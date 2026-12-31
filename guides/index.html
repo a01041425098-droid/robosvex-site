@@ -281,6 +281,14 @@
   .crumbs span[aria-hidden] { padding: 0 6px; color: var(--faint); }
   .article-hero { padding: 56px 0 42px; border-bottom: 1px solid var(--line); }
   .article-hero h1 { font-size: clamp(28px, 3.8vw, 44px); max-width: 24em; }
+  .article-hero-split { display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 40px; align-items: center; }
+  .article-figure { margin: 0; border: 1px solid var(--line); border-radius: 4px; overflow: hidden; background: #fff; }
+  .article-figure img { display: block; width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: cover; }
+  .article-figure figcaption { padding: 9px 12px; font-size: 11.5px; line-height: 1.5; color: var(--muted); border-top: 1px solid var(--line); }
+  @media (max-width: 960px) {
+    .article-hero-split { grid-template-columns: 1fr; gap: 26px; }
+    .article-figure { max-width: 560px; }
+  }
   .article-meta { margin: 18px 0 0; font-size: 13px; color: var(--muted); letter-spacing: 0.02em; }
   .article { max-width: 860px; padding: 0 0 60px; }
   .article h2 { margin: 54px 0 0; font-size: clamp(22px, 2.6vw, 30px); line-height: 1.25; font-weight: 600; letter-spacing: -0.012em; }
@@ -350,9 +358,17 @@
       <nav class="crumbs" aria-label="Breadcrumb">
         <a href="/">ROBOSVEX</a><span aria-hidden="true">/</span><span>Guides</span>
       </nav>
-      <p class="eyebrow">Guides · English</p>
-      <h1>Export and maintenance notes for pre-owned industrial robots.</h1>
-      <p class="lead">Practical English-language notes on buying and importing pre-owned industrial robots, cobots and spare parts from South Korea — HS classification, import age limits, documents, inspection and maintenance. New guides are added as the sourcing list grows.</p>
+      <div class="article-hero-split">
+        <div>
+          <p class="eyebrow">Guides · English</p>
+          <h1>Export and maintenance notes for pre-owned industrial robots.</h1>
+          <p class="lead">Practical English-language notes on buying and importing pre-owned industrial robots, cobots and spare parts from South Korea — HS classification, import age limits, documents, inspection and maintenance. New guides are added as the sourcing list grows.</p>
+        </div>
+        <figure class="article-figure">
+          <img src="/img/robots/guide-export.webp" alt="Representative studio photo: six-axis industrial robot strapped to a shipping skid beside a wooden export crate" width="960" height="640" loading="lazy" decoding="async">
+          <figcaption>*Representative studio photo. Actual nameplate, condition, and unit photos are provided upon quotation.</figcaption>
+        </figure>
+      </div>
     </div>
   </section>
 

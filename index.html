@@ -169,7 +169,7 @@
     display: flex; align-items: center; justify-content: space-between;
     gap: 20px; padding-top: 16px; padding-bottom: 16px;
   }
-  .brand { display: flex; flex-direction: column; gap: 2px; text-decoration: none; }
+  .site-header .brand { display: flex; flex-direction: column; gap: 2px; text-decoration: none; }
   .brand img { height: 38px; width: auto; display: block; }
   .brand-sub { font-size: 11.5px; letter-spacing: 0.05em; color: var(--muted); padding-left: 2px; }
   .top-nav { display: flex; flex-wrap: wrap; gap: 8px 22px; font-size: 13px; letter-spacing: 0.04em; }
@@ -201,11 +201,11 @@
   .btn:hover, .btn:focus-visible { background: #000; }
   .hero-note { font-size: 13px; color: var(--muted); max-width: 22em; }
   .hero-note strong { font-weight: 600; color: var(--ink-soft); }
-  .hero-art {
-    border: 1px solid var(--line); border-radius: 4px; background: var(--soft);
-    padding: 10px; min-height: 300px; display: flex; align-items: center; justify-content: center;
-  }
-  .hero-art svg { width: 100%; height: auto; display: block; }
+  .hero-art { margin: 0; border: 1px solid var(--line); border-radius: 4px; background: #fff; overflow: hidden; }
+  .hero-art img { width: 100%; height: auto; display: block; aspect-ratio: 4 / 3; object-fit: cover; }
+  .photo-note { margin: 10px 0 0; font-size: 12px; line-height: 1.5; color: var(--muted); }
+  .cards-note { margin-top: 16px; }
+  .vh { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 
   /* Stats */
   .stats { border-bottom: 1px solid var(--line); }
@@ -228,18 +228,23 @@
   .cards { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; margin-top: 36px; }
   .card {
     display: flex; flex-direction: column;
-    border: 1px solid var(--line); border-radius: 4px;
-    padding: 28px 28px 22px; text-decoration: none; background: var(--paper);
+    border: 1px solid var(--line); border-radius: 4px; overflow: hidden;
+    padding: 0 0 22px; text-decoration: none; background: var(--paper);
     transition: border-color .15s ease;
   }
   .card:hover, .card:focus-visible { border-color: var(--ink); outline: none; }
-  .card-top { display: flex; align-items: center; justify-content: space-between; }
-  .card-num { font-size: 12px; letter-spacing: 0.12em; color: var(--faint); font-variant-numeric: tabular-nums; }
-  .card-icon { width: 30px; height: 30px; color: var(--ink); }
-  .card h3 { margin: 18px 0 0; font-size: 21px; line-height: 1.3; font-weight: 600; letter-spacing: -0.005em; }
-  .card p { margin: 12px 0 0; font-size: 14.5px; line-height: 1.65; color: var(--muted); }
+  .card-media { position: relative; display: block; background: #fff; border-bottom: 1px solid var(--line); overflow: hidden; }
+  .card-media img { display: block; width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: cover; transition: transform .25s ease; }
+  .card:hover .card-media img { transform: scale(1.02); }
+  .card-num {
+    position: absolute; top: 12px; left: 12px; background: rgba(255,255,255,.94);
+    border: 1px solid var(--line); border-radius: 3px; padding: 2px 8px;
+    font-size: 12px; letter-spacing: 0.12em; color: var(--muted); font-variant-numeric: tabular-nums;
+  }
+  .card h3 { margin: 20px 28px 0; font-size: 21px; line-height: 1.3; font-weight: 600; letter-spacing: -0.005em; }
+  .card p { margin: 12px 28px 0; font-size: 14.5px; line-height: 1.65; color: var(--muted); }
   .card-link {
-    margin-top: auto; padding-top: 22px;
+    margin: auto 28px 0; padding-top: 20px;
     display: flex; align-items: center; justify-content: space-between; gap: 10px;
     font-size: 13px; color: var(--ink); border-top: 1px solid var(--line);
   }
@@ -261,6 +266,12 @@
   table.cat td.app { color: var(--ink-soft); }
   table.cat td.price { white-space: nowrap; color: var(--ink); font-size: 13px; }
   table.cat td.price span { display: inline-block; border-bottom: 1px solid var(--line-strong); padding-bottom: 1px; }
+  table.cat th.pic-h { width: 92px; }
+  table.cat td.pic { width: 92px; padding-right: 4px; }
+  table.cat td.pic img { display: block; width: 72px; height: 54px; object-fit: cover; border: 1px solid var(--line); border-radius: 3px; background: #fff; }
+  .band-figure { display: flex; align-items: center; gap: 18px; margin: 14px 0 0; border: 1px solid var(--line); border-radius: 4px; background: var(--paper); padding: 12px 16px; }
+  .band-figure img { display: block; width: 152px; height: 114px; object-fit: cover; border-radius: 3px; border: 1px solid var(--line); flex: none; }
+  .band-figure figcaption { font-size: 13px; line-height: 1.6; color: var(--muted); }
   .legend { margin: 14px 0 0; font-size: 12.5px; color: var(--muted); }
   .legend span { white-space: nowrap; }
   .also { margin: 30px 0 0; font-size: 14px; color: var(--muted); max-width: 60em; }
@@ -320,7 +331,6 @@
     .stat { border-left: 0; padding-left: 0; border-top: 1px solid var(--line); }
     .stat:nth-child(-n+2) { border-top: 0; }
     .stat:nth-child(even) { border-left: 1px solid var(--line); padding-left: 24px; }
-    .cards { grid-template-columns: 1fr; }
     .steps { grid-template-columns: repeat(2, 1fr); }
     .steps li { border-right: 0; border-bottom: 1px solid var(--line); padding-bottom: 18px; }
     .faq-item { grid-template-columns: 1fr; gap: 8px; }
@@ -336,6 +346,7 @@
     .contact { padding: 52px 0 56px; }
     .feature-grid { grid-template-columns: 1fr; }
     .steps { grid-template-columns: 1fr; }
+    .cards { grid-template-columns: 1fr; }
 
     /* Catalog tables -> stacked cards */
     table.cat, table.cat tbody, table.cat tr, table.cat td { display: block; width: 100%; }
@@ -352,6 +363,11 @@
     table.cat td.brand { font-size: 15px; }
     table.cat td.model { font-size: 15px; }
     table.cat td.price { white-space: normal; }
+    table.cat td.pic { width: auto; }
+    table.cat td.pic::before { display: none; }
+    table.cat td.pic img { width: 112px; height: 84px; margin-bottom: 10px; }
+    .band-figure { flex-direction: column; align-items: flex-start; gap: 10px; }
+    .band-figure img { width: 148px; height: 111px; }
   }
 </style>
 </head>
@@ -388,55 +404,11 @@
         </div>
       </div>
 
-      <div class="hero-art" role="img" aria-label="Technical line drawing of a six-axis industrial robot arm">
-        <svg viewBox="0 0 560 440" xmlns="http://www.w3.org/2000/svg" fill="none">
-          <defs>
-            <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
-              <path d="M28 0H0V28" stroke="#e8e8e4" stroke-width="1"/>
-            </pattern>
-          </defs>
-          <rect x="1" y="1" width="558" height="438" fill="url(#grid)"/>
-          <!-- floor -->
-          <line x1="36" y1="392" x2="524" y2="392" stroke="#bdbdbd" stroke-width="1.5"/>
-          <path d="M60 392l-10 10M110 392l-10 10M160 392l-10 10M210 392l-10 10M260 392l-10 10M310 392l-10 10M360 392l-10 10M410 392l-10 10M460 392l-10 10M510 392l-10 10" stroke="#d6d6d2" stroke-width="1"/>
-          <!-- pedestal -->
-          <path d="M150 392 L196 330 L344 330 L390 392 Z" stroke="#1a1a1a" stroke-width="3" stroke-linejoin="round" fill="#ffffff"/>
-          <line x1="196" y1="330" x2="344" y2="330" stroke="#1a1a1a" stroke-width="3"/>
-          <line x1="173" y1="361" x2="367" y2="361" stroke="#c9c9c5" stroke-width="1.5"/>
-          <!-- waist -->
-          <rect x="232" y="298" width="76" height="32" stroke="#1a1a1a" stroke-width="3" fill="#ffffff"/>
-          <!-- upper arm (hollow capsule) -->
-          <line x1="270" y1="298" x2="404" y2="164" stroke="#1a1a1a" stroke-width="30" stroke-linecap="round"/>
-          <line x1="270" y1="298" x2="404" y2="164" stroke="#ffffff" stroke-width="22" stroke-linecap="round"/>
-          <!-- forearm -->
-          <line x1="404" y1="164" x2="462" y2="270" stroke="#1a1a1a" stroke-width="24" stroke-linecap="round"/>
-          <line x1="404" y1="164" x2="462" y2="270" stroke="#ffffff" stroke-width="16" stroke-linecap="round"/>
-          <!-- wrist + tool flange -->
-          <line x1="462" y1="270" x2="480" y2="316" stroke="#1a1a1a" stroke-width="16" stroke-linecap="round"/>
-          <line x1="462" y1="270" x2="480" y2="316" stroke="#ffffff" stroke-width="8" stroke-linecap="round"/>
-          <!-- gripper -->
-          <path d="M468 322 L452 352 L458 356 L474 330" stroke="#1a1a1a" stroke-width="3" stroke-linejoin="round" fill="#ffffff"/>
-          <path d="M492 322 L508 352 L502 356 L486 330" stroke="#1a1a1a" stroke-width="3" stroke-linejoin="round" fill="#ffffff"/>
-          <!-- joints -->
-          <circle cx="270" cy="298" r="24" fill="#ffffff" stroke="#1a1a1a" stroke-width="3"/>
-          <circle cx="270" cy="298" r="6" fill="#1a1a1a"/>
-          <circle cx="404" cy="164" r="21" fill="#ffffff" stroke="#1a1a1a" stroke-width="3"/>
-          <circle cx="404" cy="164" r="7" fill="#f8a023"/>
-          <circle cx="462" cy="270" r="15" fill="#ffffff" stroke="#1a1a1a" stroke-width="3"/>
-          <circle cx="462" cy="270" r="4" fill="#1a1a1a"/>
-          <!-- motion arc -->
-          <path d="M196 306 A86 86 0 0 1 214 236" stroke="#b5b5b0" stroke-width="1.5" stroke-dasharray="5 5"/>
-          <path d="M214 236l-13 4 10 8" stroke="#b5b5b0" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-          <!-- callout: axis -->
-          <line x1="418" y1="146" x2="462" y2="72" stroke="#b5b5b0" stroke-width="1.2"/>
-          <line x1="462" y1="72" x2="540" y2="72" stroke="#b5b5b0" stroke-width="1.2"/>
-          <text x="538" y="62" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="12" letter-spacing="1.6" fill="#5e5e5e">6-AXIS ARTICULATED</text>
-          <!-- bottom notes -->
-          <text x="36" y="424" font-family="Arial, Helvetica, sans-serif" font-size="12" letter-spacing="1.4" fill="#5e5e5e">PAYLOAD 3–500 KG</text>
-          <text x="524" y="424" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="12" letter-spacing="1.4" fill="#5e5e5e">NAMEPLATE YEAR RECORDED</text>
-          <!-- corner tag -->
-          <text x="24" y="34" font-family="Arial, Helvetica, sans-serif" font-size="11" letter-spacing="1.8" fill="#8a8a8a">ROBOSVEX · DAEJEON, KR</text>
-        </svg>
+      <div class="hero-media">
+        <figure class="hero-art">
+          <img src="img/robots/hero-six-axis.webp" alt="Representative studio photo: six-axis articulated industrial robot arm" width="1200" height="900" fetchpriority="high" decoding="async">
+        </figure>
+        <p class="photo-note">*Representative studio photo. Actual nameplate, condition, and unit photos are provided upon quotation.</p>
       </div>
     </div>
   </section>
@@ -460,14 +432,9 @@
 
       <div class="cards">
         <a class="card" href="#industrial-robots">
-          <span class="card-top">
+          <span class="card-media">
+            <img src="img/robots/card-industrial.webp" alt="Representative studio photo: six-axis articulated industrial robot arm" width="960" height="640" loading="lazy" decoding="async">
             <span class="card-num">01</span>
-            <svg class="card-icon" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <path d="M16 3l11 6.5v13L16 29 5 22.5v-13z"/>
-              <circle cx="16" cy="16" r="4.5"/>
-              <circle cx="16" cy="16" r="1.2" fill="currentColor"/>
-              <path d="M16 11.5V7M16 20.5V25M11.5 16H7M20.5 16H25"/>
-            </svg>
           </span>
           <h3>Industrial Robots</h3>
           <p>Six-axis articulated arms, palletizing and welding robots, and semiconductor wafer-handling robots. Payloads from 3 kg to 500 kg — FANUC, ABB, KUKA, YASKAWA, KAWASAKI, MITSUBISHI, NACHI, HYUNDAI, PANASONIC and more.</p>
@@ -475,15 +442,9 @@
         </a>
 
         <a class="card" href="#cobots">
-          <span class="card-top">
+          <span class="card-media">
+            <img src="img/robots/card-cobots.webp" alt="Representative studio photo: collaborative robot arm (cobot) with gripper" width="960" height="640" loading="lazy" decoding="async">
             <span class="card-num">02</span>
-            <svg class="card-icon" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <circle cx="11" cy="13" r="6"/>
-              <circle cx="21" cy="19" r="6"/>
-              <circle cx="11" cy="13" r="1.4" fill="currentColor"/>
-              <circle cx="21" cy="19" r="1.4" fill="currentColor"/>
-              <path d="M15.2 15.2l2.6 2.1"/>
-            </svg>
           </span>
           <h3>Cobots</h3>
           <p>Collaborative robot arms and grippers for machine tending, assembly, pick-and-place and research. Representative models include the DOOSAN A0912 and the Universal Robots UR5e with an RG2 gripper.</p>
@@ -491,13 +452,9 @@
         </a>
 
         <a class="card" href="#spare-parts">
-          <span class="card-top">
+          <span class="card-media">
+            <img src="img/robots/card-spare-parts.webp" alt="Representative studio photo: robot servo motor, harmonic-drive reducer, teach pendant and controller cabinet" width="960" height="640" loading="lazy" decoding="async">
             <span class="card-num">03</span>
-            <svg class="card-icon" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <circle cx="16" cy="16" r="5"/>
-              <path d="M16 3.5v3.2M16 25.3v3.2M3.5 16h3.2M25.3 16h3.2M7.2 7.2l2.3 2.3M22.5 22.5l2.3 2.3M24.8 7.2l-2.3 2.3M9.5 22.5l-2.3 2.3"/>
-              <circle cx="16" cy="16" r="1.2" fill="currentColor"/>
-            </svg>
           </span>
           <h3>Spare Parts &amp; Maintenance</h3>
           <p>Robot controllers, wrist units, arm assemblies and grippers — plus used and refurbished DYNAMIXEL actuators, gear and bearing sets, horns, cables, brackets and U2D2 interfaces.</p>
@@ -505,18 +462,16 @@
         </a>
 
         <a class="card" href="#export">
-          <span class="card-top">
+          <span class="card-media">
+            <img src="img/robots/card-export-support.webp" alt="Representative studio photo: industrial robot arm secured in a wooden export crate" width="960" height="640" loading="lazy" decoding="async">
             <span class="card-num">04</span>
-            <svg class="card-icon" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <circle cx="16" cy="16" r="11.5"/>
-              <path d="M4.5 16h23M16 4.5c3.4 3.4 3.4 19.6 0 23M16 4.5c-3.4 3.4-3.4 19.6 0 23"/>
-            </svg>
           </span>
           <h3>Global Export Support</h3>
           <p>Export documents, HS classification guidance, nameplate year checks for import-age rules, pre-shipment inspection and video, protective packing, and sea or air freight from South Korea.</p>
           <span class="card-link"><span>See what we handle</span><span aria-hidden="true">→</span></span>
         </a>
       </div>
+      <p class="photo-note cards-note">*Representative studio photo. Actual nameplate, condition, and unit photos are provided upon quotation.</p>
     </div>
   </section>
 
@@ -535,10 +490,11 @@
         <table class="cat">
           <caption>Industrial robots — six-axis articulated</caption>
           <thead>
-            <tr><th scope="col">Brand</th><th scope="col">Model</th><th scope="col">Payload</th><th scope="col">Configuration / application</th><th scope="col">Year</th><th scope="col">Price</th></tr>
+            <tr><th scope="col" class="pic-h"><span class="vh">Photo</span></th><th scope="col">Brand</th><th scope="col">Model</th><th scope="col">Payload</th><th scope="col">Configuration / application</th><th scope="col">Year</th><th scope="col">Price</th></tr>
           </thead>
           <tbody>
             <tr>
+              <td class="pic"><img src="img/robots/sixaxis-articulated.webp" alt="Representative studio photo: six-axis articulated industrial robot" width="480" height="360" loading="lazy" decoding="async"></td>
               <td class="brand" data-label="Brand">FANUC</td>
               <td class="model" data-label="Model">M-10iD/12</td>
               <td class="payload" data-label="Payload">12 kg</td>
@@ -547,6 +503,7 @@
               <td class="price" data-label="Price"><span>Price on request</span></td>
             </tr>
             <tr>
+              <td class="pic"><img src="img/robots/sixaxis-articulated.webp" alt="Representative studio photo: six-axis articulated industrial robot" width="480" height="360" loading="lazy" decoding="async"></td>
               <td class="brand" data-label="Brand">FANUC</td>
               <td class="model" data-label="Model">M-10iA/7L (R-30iB)</td>
               <td class="payload" data-label="Payload">7 kg · 1,633 mm reach</td>
@@ -555,6 +512,7 @@
               <td class="price" data-label="Price"><span>Price on request</span></td>
             </tr>
             <tr>
+              <td class="pic"><img src="img/robots/sixaxis-heavy.webp" alt="Representative studio photo: heavy-duty six-axis industrial robot" width="480" height="360" loading="lazy" decoding="async"></td>
               <td class="brand" data-label="Brand">FANUC</td>
               <td class="model" data-label="Model">R-2000iC/210F</td>
               <td class="payload" data-label="Payload">210 kg</td>
@@ -563,6 +521,7 @@
               <td class="price" data-label="Price"><span>Price on request</span></td>
             </tr>
             <tr>
+              <td class="pic"><img src="img/robots/sixaxis-articulated.webp" alt="Representative studio photo: six-axis articulated industrial robot" width="480" height="360" loading="lazy" decoding="async"></td>
               <td class="brand" data-label="Brand">ABB</td>
               <td class="model" data-label="Model">IRB 4600</td>
               <td class="payload" data-label="Payload">20–60 kg</td>
@@ -571,6 +530,7 @@
               <td class="price" data-label="Price"><span>Price on request</span></td>
             </tr>
             <tr>
+              <td class="pic"><img src="img/robots/sixaxis-heavy.webp" alt="Representative studio photo: heavy-duty six-axis industrial robot" width="480" height="360" loading="lazy" decoding="async"></td>
               <td class="brand" data-label="Brand">KUKA</td>
               <td class="model" data-label="Model">KR 500 R2830 (KR C4)</td>
               <td class="payload" data-label="Payload">500 kg</td>
@@ -579,6 +539,7 @@
               <td class="price" data-label="Price"><span>Price on request</span></td>
             </tr>
             <tr>
+              <td class="pic"><img src="img/robots/sixaxis-articulated.webp" alt="Representative studio photo: six-axis articulated industrial robot" width="480" height="360" loading="lazy" decoding="async"></td>
               <td class="brand" data-label="Brand">YASKAWA</td>
               <td class="model" data-label="Model">MOTOMAN GP8</td>
               <td class="payload" data-label="Payload">8 kg · 727 mm reach</td>
@@ -587,6 +548,7 @@
               <td class="price" data-label="Price"><span>Price on request</span></td>
             </tr>
                       <tr>
+              <td class="pic"><img src="img/robots/sixaxis-heavy.webp" alt="Representative studio photo: heavy-duty six-axis industrial robot" width="480" height="360" loading="lazy" decoding="async"></td>
               <td class="brand" data-label="Brand">ABB</td>
               <td class="model" data-label="Model">IRB 6700</td>
               <td class="payload" data-label="Payload">150–300 kg</td>
@@ -595,6 +557,7 @@
               <td class="price" data-label="Price"><span>Price on request</span></td>
             </tr>
             <tr>
+              <td class="pic"><img src="img/robots/sixaxis-heavy.webp" alt="Representative studio photo: heavy-duty six-axis industrial robot" width="480" height="360" loading="lazy" decoding="async"></td>
               <td class="brand" data-label="Brand">FANUC</td>
               <td class="model" data-label="Model">R-2000iB/210F</td>
               <td class="payload" data-label="Payload">210 kg</td>
@@ -603,6 +566,7 @@
               <td class="price" data-label="Price"><span>Price on request</span></td>
             </tr>
             <tr>
+              <td class="pic"><img src="img/robots/sixaxis-articulated.webp" alt="Representative studio photo: six-axis articulated industrial robot" width="480" height="360" loading="lazy" decoding="async"></td>
               <td class="brand" data-label="Brand">FANUC</td>
               <td class="model" data-label="Model">M-16i</td>
               <td class="payload" data-label="Payload">16 kg</td>
@@ -611,6 +575,7 @@
               <td class="price" data-label="Price"><span>Price on request</span></td>
             </tr>
             <tr>
+              <td class="pic"><img src="img/robots/sixaxis-articulated.webp" alt="Representative studio photo: six-axis articulated industrial robot" width="480" height="360" loading="lazy" decoding="async"></td>
               <td class="brand" data-label="Brand">FANUC</td>
               <td class="model" data-label="Model">M-710i</td>
               <td class="payload" data-label="Payload">50 kg</td>
@@ -619,6 +584,7 @@
               <td class="price" data-label="Price"><span>Price on request</span></td>
             </tr>
             <tr>
+              <td class="pic"><img src="img/robots/sixaxis-heavy.webp" alt="Representative studio photo: heavy-duty six-axis industrial robot" width="480" height="360" loading="lazy" decoding="async"></td>
               <td class="brand" data-label="Brand">FANUC</td>
               <td class="model" data-label="Model">M-900iB / M-900iA</td>
               <td class="payload" data-label="Payload">—</td>
@@ -627,6 +593,7 @@
               <td class="price" data-label="Price"><span>Price on request</span></td>
             </tr>
             <tr>
+              <td class="pic"><img src="img/robots/sixaxis-heavy.webp" alt="Representative studio photo: heavy-duty six-axis industrial robot" width="480" height="360" loading="lazy" decoding="async"></td>
               <td class="brand" data-label="Brand">KAWASAKI</td>
               <td class="model" data-label="Model">CX210L</td>
               <td class="payload" data-label="Payload">210 kg</td>
@@ -635,6 +602,7 @@
               <td class="price" data-label="Price"><span>Price on request</span></td>
             </tr>
             <tr>
+              <td class="pic"><img src="img/robots/sixaxis-articulated.webp" alt="Representative studio photo: six-axis articulated industrial robot" width="480" height="360" loading="lazy" decoding="async"></td>
               <td class="brand" data-label="Brand">MITSUBISHI</td>
               <td class="model" data-label="Model">RV-4FLC-1D1-S19</td>
               <td class="payload" data-label="Payload">—</td>
@@ -643,6 +611,7 @@
               <td class="price" data-label="Price"><span>Price on request</span></td>
             </tr>
             <tr>
+              <td class="pic"><img src="img/robots/sixaxis-heavy.webp" alt="Representative studio photo: heavy-duty six-axis industrial robot" width="480" height="360" loading="lazy" decoding="async"></td>
               <td class="brand" data-label="Brand">YASKAWA</td>
               <td class="model" data-label="Model">GP180-120 (DX200)</td>
               <td class="payload" data-label="Payload">120 kg</td>
@@ -651,6 +620,7 @@
               <td class="price" data-label="Price"><span>Price on request</span></td>
             </tr>
             <tr>
+              <td class="pic"><img src="img/robots/sixaxis-articulated.webp" alt="Representative studio photo: six-axis articulated industrial robot" width="480" height="360" loading="lazy" decoding="async"></td>
               <td class="brand" data-label="Brand">YASKAWA</td>
               <td class="model" data-label="Model">MH5 (DX100)</td>
               <td class="payload" data-label="Payload">5 kg · 706 mm</td>
@@ -659,6 +629,7 @@
               <td class="price" data-label="Price"><span>Price on request</span></td>
             </tr>
             <tr>
+              <td class="pic"><img src="img/robots/sixaxis-articulated.webp" alt="Representative studio photo: six-axis articulated industrial robot" width="480" height="360" loading="lazy" decoding="async"></td>
               <td class="brand" data-label="Brand">NACHI</td>
               <td class="model" data-label="Model">AW10-60</td>
               <td class="payload" data-label="Payload">—</td>
@@ -667,6 +638,7 @@
               <td class="price" data-label="Price"><span>Price on request</span></td>
             </tr>
             <tr>
+              <td class="pic"><img src="img/robots/sixaxis-articulated.webp" alt="Representative studio photo: six-axis articulated industrial robot" width="480" height="360" loading="lazy" decoding="async"></td>
               <td class="brand" data-label="Brand">MITSUBISHI</td>
               <td class="model" data-label="Model">RV-2SQ</td>
               <td class="payload" data-label="Payload">3 kg</td>
@@ -675,6 +647,7 @@
               <td class="price" data-label="Price"><span>Price on request</span></td>
             </tr>
             <tr>
+              <td class="pic"><img src="img/robots/sixaxis-articulated.webp" alt="Representative studio photo: six-axis articulated industrial robot" width="480" height="360" loading="lazy" decoding="async"></td>
               <td class="brand" data-label="Brand">FANUC</td>
               <td class="model" data-label="Model">M-421iA (R-J3iC)</td>
               <td class="payload" data-label="Payload">—</td>
@@ -691,10 +664,11 @@
         <table class="cat">
           <caption>Industrial robots — welding</caption>
           <thead>
-            <tr><th scope="col">Brand</th><th scope="col">Model</th><th scope="col">Payload</th><th scope="col">Configuration / application</th><th scope="col">Year</th><th scope="col">Price</th></tr>
+            <tr><th scope="col" class="pic-h"><span class="vh">Photo</span></th><th scope="col">Brand</th><th scope="col">Model</th><th scope="col">Payload</th><th scope="col">Configuration / application</th><th scope="col">Year</th><th scope="col">Price</th></tr>
           </thead>
           <tbody>
             <tr>
+              <td class="pic"><img src="img/robots/welding-robot.webp" alt="Representative studio photo: six-axis arc-welding robot arm with welding torch" width="480" height="360" loading="lazy" decoding="async"></td>
               <td class="brand" data-label="Brand">FANUC</td>
               <td class="model" data-label="Model">S-420iW</td>
               <td class="payload" data-label="Payload">160 kg</td>
@@ -703,6 +677,7 @@
               <td class="price" data-label="Price"><span>Price on request</span></td>
             </tr>
             <tr>
+              <td class="pic"><img src="img/robots/welding-robot.webp" alt="Representative studio photo: six-axis arc-welding robot arm with welding torch" width="480" height="360" loading="lazy" decoding="async"></td>
               <td class="brand" data-label="Brand">HYUNDAI</td>
               <td class="model" data-label="Model">Arc welding robot</td>
               <td class="payload" data-label="Payload">—</td>
@@ -711,6 +686,7 @@
               <td class="price" data-label="Price"><span>Price on request</span></td>
             </tr>
                       <tr>
+              <td class="pic"><img src="img/robots/welding-robot.webp" alt="Representative studio photo: six-axis arc-welding robot arm with welding torch" width="480" height="360" loading="lazy" decoding="async"></td>
               <td class="brand" data-label="Brand">HYUNDAI</td>
               <td class="model" data-label="Model">Spot welding robot</td>
               <td class="payload" data-label="Payload">—</td>
@@ -719,6 +695,7 @@
               <td class="price" data-label="Price"><span>Price on request</span></td>
             </tr>
             <tr>
+              <td class="pic"><img src="img/robots/welding-robot.webp" alt="Representative studio photo: six-axis arc-welding robot arm with welding torch" width="480" height="360" loading="lazy" decoding="async"></td>
               <td class="brand" data-label="Brand">PANASONIC</td>
               <td class="model" data-label="Model">WG3 1400</td>
               <td class="payload" data-label="Payload">—</td>
@@ -734,10 +711,11 @@
         <table class="cat">
           <caption>Industrial robots — palletizing</caption>
           <thead>
-            <tr><th scope="col">Brand</th><th scope="col">Model</th><th scope="col">Payload</th><th scope="col">Configuration / application</th><th scope="col">Year</th><th scope="col">Price</th></tr>
+            <tr><th scope="col" class="pic-h"><span class="vh">Photo</span></th><th scope="col">Brand</th><th scope="col">Model</th><th scope="col">Payload</th><th scope="col">Configuration / application</th><th scope="col">Year</th><th scope="col">Price</th></tr>
           </thead>
           <tbody>
             <tr>
+              <td class="pic"><img src="img/robots/palletizing-robot.webp" alt="Representative studio photo: palletizing robot arm with vacuum gripper over cartons" width="480" height="360" loading="lazy" decoding="async"></td>
               <td class="brand" data-label="Brand">FANUC</td>
               <td class="model" data-label="Model">Palletizing package</td>
               <td class="payload" data-label="Payload">—</td>
@@ -755,10 +733,11 @@
         <table class="cat">
           <caption>Industrial robots — semiconductor and wafer-handling</caption>
           <thead>
-            <tr><th scope="col">Brand</th><th scope="col">Model</th><th scope="col">Payload</th><th scope="col">Configuration / application</th><th scope="col">Year</th><th scope="col">Price</th></tr>
+            <tr><th scope="col" class="pic-h"><span class="vh">Photo</span></th><th scope="col">Brand</th><th scope="col">Model</th><th scope="col">Payload</th><th scope="col">Configuration / application</th><th scope="col">Year</th><th scope="col">Price</th></tr>
           </thead>
           <tbody>
             <tr>
+              <td class="pic"><img src="img/robots/wafer-robot.webp" alt="Representative studio photo: semiconductor wafer-handling robot" width="480" height="360" loading="lazy" decoding="async"></td>
               <td class="brand" data-label="Brand">KAWASAKI</td>
               <td class="model" data-label="Model">3NT520B-A001</td>
               <td class="payload" data-label="Payload">—</td>
@@ -767,6 +746,7 @@
               <td class="price" data-label="Price"><span>Price on request</span></td>
             </tr>
             <tr>
+              <td class="pic"><img src="img/robots/wafer-robot.webp" alt="Representative studio photo: semiconductor wafer-handling robot" width="480" height="360" loading="lazy" decoding="async"></td>
               <td class="brand" data-label="Brand">YASKAWA</td>
               <td class="model" data-label="Model">XU-RC845M-C01</td>
               <td class="payload" data-label="Payload">—</td>
@@ -775,6 +755,7 @@
               <td class="price" data-label="Price"><span>Price on request</span></td>
             </tr>
             <tr>
+              <td class="pic"><img src="img/robots/wafer-robot.webp" alt="Representative studio photo: semiconductor wafer-handling robot" width="480" height="360" loading="lazy" decoding="async"></td>
               <td class="brand" data-label="Brand">Brooks</td>
               <td class="model" data-label="Model">Magnatran7 Series8 VTR</td>
               <td class="payload" data-label="Payload">—</td>
@@ -783,6 +764,7 @@
               <td class="price" data-label="Price"><span>Price on request</span></td>
             </tr>
                       <tr>
+              <td class="pic"><img src="img/robots/wafer-robot.webp" alt="Representative studio photo: semiconductor wafer-handling robot" width="480" height="360" loading="lazy" decoding="async"></td>
               <td class="brand" data-label="Brand">KAWASAKI</td>
               <td class="model" data-label="Model">3NS420B-C003</td>
               <td class="payload" data-label="Payload">—</td>
@@ -791,6 +773,7 @@
               <td class="price" data-label="Price"><span>Price on request</span></td>
             </tr>
             <tr>
+              <td class="pic"><img src="img/robots/wafer-robot.webp" alt="Representative studio photo: semiconductor wafer-handling robot" width="480" height="360" loading="lazy" decoding="async"></td>
               <td class="brand" data-label="Brand">YASKAWA</td>
               <td class="model" data-label="Model">XU-RC845M-A02</td>
               <td class="payload" data-label="Payload">—</td>
@@ -799,6 +782,7 @@
               <td class="price" data-label="Price"><span>Price on request</span></td>
             </tr>
             <tr>
+              <td class="pic"><img src="img/robots/wafer-robot.webp" alt="Representative studio photo: semiconductor wafer-handling robot" width="480" height="360" loading="lazy" decoding="async"></td>
               <td class="brand" data-label="Brand">TAZMO</td>
               <td class="model" data-label="Model">ET502A-WSNE</td>
               <td class="payload" data-label="Payload">—</td>
@@ -807,6 +791,7 @@
               <td class="price" data-label="Price"><span>Price on request</span></td>
             </tr>
             <tr>
+              <td class="pic"><img src="img/robots/wafer-robot.webp" alt="Representative studio photo: semiconductor wafer-handling robot" width="480" height="360" loading="lazy" decoding="async"></td>
               <td class="brand" data-label="Brand">TEL</td>
               <td class="model" data-label="Model">VESTA</td>
               <td class="payload" data-label="Payload">—</td>
@@ -815,6 +800,7 @@
               <td class="price" data-label="Price"><span>Price on request</span></td>
             </tr>
             <tr>
+              <td class="pic"><img src="img/robots/wafer-robot.webp" alt="Representative studio photo: semiconductor wafer-handling robot" width="480" height="360" loading="lazy" decoding="async"></td>
               <td class="brand" data-label="Brand">RORZE</td>
               <td class="model" data-label="Model">RR717L1521</td>
               <td class="payload" data-label="Payload">—</td>
@@ -831,10 +817,11 @@
         <table class="cat">
           <caption>Cobots — collaborative robots</caption>
           <thead>
-            <tr><th scope="col">Brand</th><th scope="col">Model</th><th scope="col">Payload</th><th scope="col">Configuration / application</th><th scope="col">Year</th><th scope="col">Price</th></tr>
+            <tr><th scope="col" class="pic-h"><span class="vh">Photo</span></th><th scope="col">Brand</th><th scope="col">Model</th><th scope="col">Payload</th><th scope="col">Configuration / application</th><th scope="col">Year</th><th scope="col">Price</th></tr>
           </thead>
           <tbody>
             <tr>
+              <td class="pic"><img src="img/robots/cobot-arm.webp" alt="Representative studio photo: collaborative robot arm (cobot) with gripper" width="480" height="360" loading="lazy" decoding="async"></td>
               <td class="brand" data-label="Brand">DOOSAN</td>
               <td class="model" data-label="Model">A0912</td>
               <td class="payload" data-label="Payload">9 kg</td>
@@ -843,6 +830,7 @@
               <td class="price" data-label="Price"><span>Price on request</span></td>
             </tr>
             <tr>
+              <td class="pic"><img src="img/robots/cobot-arm.webp" alt="Representative studio photo: collaborative robot arm (cobot) with gripper" width="480" height="360" loading="lazy" decoding="async"></td>
               <td class="brand" data-label="Brand">Universal Robots</td>
               <td class="model" data-label="Model">UR5e + RG2 gripper</td>
               <td class="payload" data-label="Payload">5 kg</td>
@@ -851,6 +839,7 @@
               <td class="price" data-label="Price"><span>Price on request</span></td>
             </tr>
                       <tr>
+              <td class="pic"><img src="img/robots/cobot-arm.webp" alt="Representative studio photo: collaborative robot arm (cobot) with gripper" width="480" height="360" loading="lazy" decoding="async"></td>
               <td class="brand" data-label="Brand">DOOSAN</td>
               <td class="model" data-label="Model">Cobot arm set — RB-850 / TM-12 / TM-14 / FR-5</td>
               <td class="payload" data-label="Payload">—</td>
@@ -867,10 +856,11 @@
         <table class="cat">
           <caption>Spare parts and maintenance items</caption>
           <thead>
-            <tr><th scope="col">Brand</th><th scope="col">Item</th><th scope="col">Payload</th><th scope="col">Description</th><th scope="col">Year</th><th scope="col">Price</th></tr>
+            <tr><th scope="col" class="pic-h"><span class="vh">Photo</span></th><th scope="col">Brand</th><th scope="col">Item</th><th scope="col">Payload</th><th scope="col">Description</th><th scope="col">Year</th><th scope="col">Price</th></tr>
           </thead>
           <tbody>
             <tr>
+              <td class="pic"><img src="img/robots/spare-wrist-unit.webp" alt="Representative studio photo: spare robot wrist unit assembly" width="480" height="360" loading="lazy" decoding="async"></td>
               <td class="brand" data-label="Brand">HYUNDAI WIA</td>
               <td class="model" data-label="Item">SUB04</td>
               <td class="payload" data-label="Payload">—</td>
@@ -879,6 +869,7 @@
               <td class="price" data-label="Price"><span>Price on request</span></td>
             </tr>
             <tr>
+              <td class="pic"><img src="img/robots/spare-controller.webp" alt="Representative studio photo: industrial robot controller cabinet with teach pendant" width="480" height="360" loading="lazy" decoding="async"></td>
               <td class="brand" data-label="Brand">Brooks</td>
               <td class="model" data-label="Item">Fusion Controller</td>
               <td class="payload" data-label="Payload">—</td>
@@ -887,6 +878,7 @@
               <td class="price" data-label="Price"><span>Price on request</span></td>
             </tr>
             <tr>
+              <td class="pic"><img src="img/robots/spare-actuator.webp" alt="Representative studio photo: compact smart servo actuator module" width="480" height="360" loading="lazy" decoding="async"></td>
               <td class="brand" data-label="Brand">DYNAMIXEL</td>
               <td class="model" data-label="Item">Actuators &amp; maintenance kit items</td>
               <td class="payload" data-label="Payload">—</td>
@@ -895,6 +887,7 @@
               <td class="price" data-label="Price"><span>Price on request</span></td>
             </tr>
                       <tr>
+              <td class="pic"><img src="img/robots/spare-arm-assembly.webp" alt="Representative studio photo: spare robot arm assembly (upper-arm link and forearm)" width="480" height="360" loading="lazy" decoding="async"></td>
               <td class="brand" data-label="Brand">Brooks</td>
               <td class="model" data-label="Item">Magnatran7 LeapFrog</td>
               <td class="payload" data-label="Payload">—</td>
@@ -906,6 +899,10 @@
         </table>
       </div>
       <h4 class="sub-title" id="consumables">Maintenance consumables &amp; compatible parts</h4>
+      <figure class="band-figure">
+        <img src="img/robots/harmonic-reducer.webp" alt="Representative studio photo: strain-wave (harmonic) reducer unit" width="480" height="360" loading="lazy" decoding="async">
+        <figcaption>Representative studio photo — strain-wave (harmonic) reducer unit, one of the joint-reducer consumables listed below. Close-up photos of individual consumable items are provided with the quotation.</figcaption>
+      </figure>
       <div class="table-wrap">
         <table class="cat">
           <caption>Maintenance consumables and compatible parts</caption>
@@ -974,6 +971,7 @@
       </div>
 
 
+      <p class="legend">*Representative studio photo. Actual nameplate, condition, and unit photos are provided upon quotation.</p>
       <p class="legend"><span>—</span> Not stated in the current listing; confirmed before quotation. &nbsp; <span>TBC</span> Year of manufacture to be confirmed from the nameplate. &nbsp; <span>New</span> Factory-new unit, unused — used-machinery age rules do not apply.</p>
       <p class="legend">Consumables and DYNAMIXEL maintenance items are independently sourced and are not affiliated with or authorised by the brand owners. Condition and contents are stated per item in the quotation.</p>
 
