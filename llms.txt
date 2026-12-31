@@ -12,75 +12,77 @@ Key facts
 - Independence: ROBOSVEX is an independent supplier, not an authorized distributor of the manufacturers named.
 - Photos: the hero, category, catalog and guide images are representative studio photographs (unbranded, white background); actual nameplate, condition and unit photos are provided upon quotation.
 - Catalog: 46 entries (launched 31 December 2026 with 16; 30 added the same day) — industrial robots, cobots, wafer-handling robots, spare parts and maintenance consumables.
+- Pages: 4 category pages (/robots/, /cobots/, /spare-parts/, /consumables/) and 46 individual product pages under /catalog/{slug}/, each with specifications, a representative photo, a one-click quotation email link and FAQ.
 
 ## Categories
-- Industrial Robots: six-axis articulated arms, palletizing and welding robots, and semiconductor wafer-handling robots (payloads 3 kg to 500 kg).
-- Cobots: collaborative robot arms and grippers.
-- Spare Parts & Maintenance: robot controllers, wrist units, arm assemblies, grippers; joint reducers, encoder backup batteries, joint grease, 3D LiDAR sensors, AGV battery packs; used and refurbished DYNAMIXEL actuators, gear and bearing sets, horns, cables, brackets and U2D2 interfaces.
-- Global Export Support: export documents, HS classification guidance, nameplate year checks, inspection, protective packing, sea or air freight from South Korea.
+- Industrial Robots — https://robosvex.com/robots/ — six-axis articulated arms, welding robots, a palletizing package and semiconductor wafer-handling robots (payloads 3 kg to 500 kg; 31 entries).
+- Cobots — https://robosvex.com/cobots/ — collaborative robot arms and grippers (3 entries).
+- Spare Parts — https://robosvex.com/spare-parts/ — robot wrist unit, controller, arm assembly and DYNAMIXEL actuators and maintenance items (4 entries).
+- Maintenance Consumables — https://robosvex.com/consumables/ — joint reducers, encoder backup battery pack, joint grease, 3D LiDAR sensor, AGV / AMR battery pack and DYNAMIXEL maintenance sets (8 entries).
+- Global Export Support — export documents, HS classification guidance, nameplate year checks, inspection, protective packing, sea or air freight from South Korea.
 
 ## Catalog (December 2026 sourcing list — 65 units, 19 brands; 46 catalog entries)
-All items: Price on request.
+All items: Price on request. Each entry links to its own page.
 
 ### Industrial Robots — six-axis articulated
-- FANUC M-10iD/12 — 12 kg — six-axis articulated, with camera — year TBC
-- FANUC M-10iA/7L (R-30iB) — 7 kg, 1,633 mm reach — 2018
-- FANUC R-2000iC/210F — 210 kg — heavy-duty handling and palletizing — year TBC
-- ABB IRB 4600 — 20–60 kg — year TBC
-- KUKA KR 500 R2830 (KR C4) — 500 kg — year TBC
-- YASKAWA MOTOMAN GP8 — 8 kg, 727 mm reach — with controller and pendant — 2020
-- ABB IRB 6700 — 150–300 kg — Heavy-duty six-axis articulated — year TBC
-- FANUC R-2000iB/210F — 210 kg — Heavy-duty six-axis articulated — year TBC
-- FANUC M-16i — 16 kg — Six-axis articulated — year TBC
-- FANUC M-710i — 50 kg — Six-axis articulated — year TBC
-- FANUC M-900iB / M-900iA — — — Large six-axis articulated — new unit — year New
-- KAWASAKI CX210L — 210 kg — Six-axis articulated — year TBC
-- MITSUBISHI RV-4FLC-1D1-S19 — — — Six-axis articulated — year TBC
-- YASKAWA GP180-120 (DX200) — 120 kg — Six-axis articulated — unused — year TBC
-- YASKAWA MH5 (DX100) — 5 kg · 706 mm — Compact six-axis — education / entry model — year TBC
-- NACHI AW10-60 — — — Handling robot — year 2013
-- MITSUBISHI RV-2SQ — 3 kg — Six-axis articulated — year 2010
-- FANUC M-421iA (R-J3iC) — — — Six-axis articulated — year TBC
+- FANUC M-10iD/12 — 12 kg — Six-axis articulated, with camera — year TBC — https://robosvex.com/catalog/fanuc-m-10id-12/
+- FANUC M-10iA/7L (R-30iB) — 7 kg — Six-axis articulated, long arm — year 2018 — https://robosvex.com/catalog/fanuc-m-10ia-7l-r-30ib/
+- FANUC R-2000iC/210F — 210 kg — Heavy-duty six-axis, handling and palletizing — year TBC — https://robosvex.com/catalog/fanuc-r-2000ic-210f/
+- ABB IRB 4600 — 20–60 kg — Six-axis articulated — year TBC — https://robosvex.com/catalog/abb-irb-4600/
+- KUKA KR 500 R2830 (KR C4) — 500 kg — Heavy-duty six-axis — year TBC — https://robosvex.com/catalog/kuka-kr-500-r2830-kr-c4/
+- YASKAWA MOTOMAN GP8 — 8 kg — Six-axis articulated, with controller and pendant — year 2020 — https://robosvex.com/catalog/yaskawa-motoman-gp8/
+- ABB IRB 6700 — 150–300 kg — Heavy-duty six-axis articulated — year TBC — https://robosvex.com/catalog/abb-irb-6700/
+- FANUC R-2000iB/210F — 210 kg — Heavy-duty six-axis articulated — year TBC — https://robosvex.com/catalog/fanuc-r-2000ib-210f/
+- FANUC M-16i — 16 kg — Six-axis articulated — year TBC — https://robosvex.com/catalog/fanuc-m-16i/
+- FANUC M-710i — 50 kg — Six-axis articulated — year TBC — https://robosvex.com/catalog/fanuc-m-710i/
+- FANUC M-900iB / M-900iA — — — Large six-axis articulated — new unit — year New — https://robosvex.com/catalog/fanuc-m-900ib-m-900ia/
+- KAWASAKI CX210L — 210 kg — Six-axis articulated — year TBC — https://robosvex.com/catalog/kawasaki-cx210l/
+- MITSUBISHI RV-4FLC-1D1-S19 — — — Six-axis articulated — year TBC — https://robosvex.com/catalog/mitsubishi-rv-4flc-1d1-s19/
+- YASKAWA GP180-120 (DX200) — 120 kg — Six-axis articulated — unused — year TBC — https://robosvex.com/catalog/yaskawa-gp180-120-dx200/
+- YASKAWA MH5 (DX100) — 5 kg — Compact six-axis — education / entry model — year TBC — https://robosvex.com/catalog/yaskawa-mh5-dx100/
+- NACHI AW10-60 — — — Handling robot — year 2013 — https://robosvex.com/catalog/nachi-aw10-60/
+- MITSUBISHI RV-2SQ — 3 kg — Six-axis articulated — year 2010 — https://robosvex.com/catalog/mitsubishi-rv-2sq/
+- FANUC M-421iA (R-J3iC) — — — Six-axis articulated — year TBC — https://robosvex.com/catalog/fanuc-m-421ia-r-j3ic/
 
 ### Industrial Robots — welding
-- FANUC S-420iW — 160 kg — spot-welding robot — 1998
-- HYUNDAI arc welding robot — 2017
-- HYUNDAI Spot welding robot — Spot-welding robot — 2020
-- PANASONIC WG3 1400 — Arc-welding robot — TBC
+- FANUC S-420iW — 160 kg — Spot-welding robot — year 1998 — https://robosvex.com/catalog/fanuc-s-420iw/
+- HYUNDAI Arc welding robot — — — Arc-welding robot — year 2017 — https://robosvex.com/catalog/hyundai-arc-welding-robot/
+- HYUNDAI Spot welding robot — — — Spot-welding robot — year 2020 — https://robosvex.com/catalog/hyundai-spot-welding-robot/
+- PANASONIC WG3 1400 — — — Arc-welding robot — year TBC — https://robosvex.com/catalog/panasonic-wg3-1400/
 
 ### Industrial Robots — palletizing
-- FANUC Palletizing package — components (robot, controller, gripper) confirmed on request — year TBC
+- FANUC Palletizing package — — — Palletizing robot package — components (robot, controller, gripper) confirmed on request — year TBC — https://robosvex.com/catalog/fanuc-palletizing-package/
 
 ### Industrial Robots — semiconductor & wafer-handling
-- KAWASAKI 3NT520B-A001 — wafer-handling robot with aligner — year TBC
-- YASKAWA XU-RC845M-C01 — wafer-handling robot, edge grip and mapping — year TBC
-- Brooks Magnatran7 Series8 VTR — vacuum wafer-transfer robot — year TBC
-- KAWASAKI 3NS420B-C003 — ATM wafer-transfer robot — year TBC
-- YASKAWA XU-RC845M-A02 — Wafer-handling robot — vacuum grip — year TBC
-- TAZMO ET502A-WSNE — Wafer-handling robot — year TBC
-- TEL VESTA — Vacuum wafer-handling robot — year TBC
-- RORZE RR717L1521 — Wafer-handling robot with travel axis — year TBC
+- KAWASAKI 3NT520B-A001 — — — Wafer-handling robot with aligner — year TBC — https://robosvex.com/catalog/kawasaki-3nt520b-a001/
+- YASKAWA XU-RC845M-C01 — — — Wafer-handling robot, edge grip and mapping — year TBC — https://robosvex.com/catalog/yaskawa-xu-rc845m-c01/
+- Brooks Magnatran7 Series8 VTR — — — Vacuum wafer-transfer robot — year TBC — https://robosvex.com/catalog/brooks-magnatran7-series8-vtr/
+- KAWASAKI 3NS420B-C003 — — — ATM wafer-transfer robot — year TBC — https://robosvex.com/catalog/kawasaki-3ns420b-c003/
+- YASKAWA XU-RC845M-A02 — — — Wafer-handling robot — vacuum grip — year TBC — https://robosvex.com/catalog/yaskawa-xu-rc845m-a02/
+- TAZMO ET502A-WSNE — — — Wafer-handling robot — year TBC — https://robosvex.com/catalog/tazmo-et502a-wsne/
+- TEL VESTA — — — Vacuum wafer-handling robot — year TBC — https://robosvex.com/catalog/tel-vesta/
+- RORZE RR717L1521 — — — Wafer-handling robot with travel axis — year TBC — https://robosvex.com/catalog/rorze-rr717l1521/
 
 ### Cobots
-- DOOSAN A0912 — 9 kg — collaborative robot — 2024
-- Universal Robots UR5e + RG2 gripper — 5 kg — 2019
-- DOOSAN cobot arm set — RB-850 / TM-12 / TM-14 / FR-5 + grippers — collaborative robot arms (four models) — year TBC
+- DOOSAN A0912 — 9 kg — Collaborative robot — year 2024 — https://robosvex.com/catalog/doosan-a0912/
+- Universal Robots UR5e + RG2 gripper — 5 kg — Collaborative robot with gripper — year 2019 — https://robosvex.com/catalog/universal-robots-ur5e-rg2-gripper/
+- DOOSAN Cobot arm set — RB-850 / TM-12 / TM-14 / FR-5 — — — Collaborative robot arms (four models) with grippers — set — year TBC — https://robosvex.com/catalog/doosan-cobot-arm-set-rb-850-tm-12-tm-14-fr-5/
 
-### Spare Parts & Maintenance
-- HYUNDAI WIA SUB04 — wrist unit assembly — spare part
-- Brooks Fusion Controller — robot controller for Razor-series robots — spare part
-- Brooks Magnatran7 LeapFrog — arm assembly for the Magnatran7 wafer robot — spare part
-- DYNAMIXEL actuators and maintenance kit items — used/refurbished X / MX / AX series actuators, gear and bearing sets, horns, cables, brackets, U2D2 interface
+### Spare Parts
+- HYUNDAI WIA SUB04 — Wrist unit assembly — spare part — https://robosvex.com/catalog/hyundai-wia-sub04/
+- Brooks Fusion Controller — Robot controller for Razor-series robots — spare part — https://robosvex.com/catalog/brooks-fusion-controller/
+- DYNAMIXEL Actuators & maintenance kit items — Used and refurbished actuators (X · MX · AX series), gear and bearing sets, horns, cables, brackets, U2D2 interface — condition stated per item — https://robosvex.com/catalog/dynamixel-actuators-maintenance-kit-items/
+- Brooks Magnatran7 LeapFrog — Arm assembly for the Magnatran7 wafer robot — spare part — https://robosvex.com/catalog/brooks-magnatran7-leapfrog-arm-assembly/
 
 ### Maintenance consumables & compatible parts
-- Strain-wave (harmonic) reducer unit — Joint reducer — Joint reducer for six-axis arms — frame size, ratio and mounting matched to the robot model and axis — New and refurbished — confirmed per order
-- RV (cycloidal) reducer unit — Joint reducer — RV-style reducer for the base and shoulder joints of medium to heavy payload arms — model-specific — New and refurbished — confirmed per order
-- Encoder backup battery pack — Controller battery — Backup battery for absolute-encoder memory in robot controllers — connector and voltage confirmed by controller family — New
-- Robot joint grease — Lubricant — Grease for strain-wave and RV joints — cartridge or can; grade matched to the reducer specification — New
-- 3D LiDAR sensor — AGV / AMR sensor — 3D LiDAR for navigation, mapping and obstacle detection on AGVs and AMRs — model and range on request — Used, refurbished and new
-- AGV / AMR battery pack — Traction battery — Lithium (LiFePO4) or lead-acid battery pack for AGV and AMR platforms — voltage and capacity confirmed on request — New and refurbished
-- DYNAMIXEL X430-210 gear & bearing set — Actuator spare set — Gear and bearing replacement set for XM430-W210 series actuators — New spare set — inspected
-- DYNAMIXEL maintenance kit (bundle) — Maintenance kit — Gear set, horn, cable, bracket and U2D2 interface in one set — contents matched to the actuator model — Kit — contents confirmed on request
+- Strain-wave (harmonic) reducer unit — Joint reducer — Joint reducer for six-axis arms — frame size, ratio and mounting matched to the robot model and axis — New and refurbished — confirmed per order — https://robosvex.com/catalog/strain-wave-harmonic-reducer-unit/
+- RV (cycloidal) reducer unit — Joint reducer — RV-style reducer for the base and shoulder joints of medium to heavy payload arms — model-specific — New and refurbished — confirmed per order — https://robosvex.com/catalog/rv-cycloidal-reducer-unit/
+- Encoder backup battery pack — Controller battery — Backup battery for absolute-encoder memory in robot controllers — connector and voltage confirmed by controller family — New — https://robosvex.com/catalog/encoder-backup-battery-pack/
+- Robot joint grease — Lubricant — Grease for strain-wave and RV joints — cartridge or can; grade matched to the reducer specification — New — https://robosvex.com/catalog/robot-joint-grease/
+- 3D LiDAR sensor — AGV / AMR sensor — 3D LiDAR for navigation, mapping and obstacle detection on AGVs and AMRs — model and range on request — Used, refurbished and new — https://robosvex.com/catalog/3d-lidar-sensor/
+- AGV / AMR battery pack — Traction battery — Lithium (LiFePO4) or lead-acid battery pack for AGV and AMR platforms — voltage and capacity confirmed on request — New and refurbished — https://robosvex.com/catalog/agv-amr-battery-pack/
+- DYNAMIXEL X430-210 gear & bearing set — Actuator spare set — Gear and bearing replacement set for XM430-W210 series actuators — New spare set — inspected — https://robosvex.com/catalog/dynamixel-x430-210-gear-bearing-set/
+- DYNAMIXEL maintenance kit (bundle) — Maintenance kit — Gear set, horn, cable, bracket and U2D2 interface in one set — contents matched to the actuator model — Kit — contents confirmed on request — https://robosvex.com/catalog/dynamixel-maintenance-kit-bundle/
 
 Also in the current sourcing list: FANUC M-410iC/185 (palletizing), FANUC M-710iB (50 kg), ABB IRB 6600 and IRB 2400, KUKA KR180, KAWASAKI RA020N and FS30L and BX200L, MITSUBISHI MELFA RV-4FL-D, NACHI SH200 and MZ07, DAIHEN MV-50, PANASONIC WG1400 (welding, 2 units), YASKAWA ECR200 (200 kg, unused) and MH215II (215 kg, unused), a YASKAWA MOTOMAN six-axis arm (arm only, no controller), a SEIKO EPSON SCARA robot, and further wafer-handling robots — Brooks Reliance 4-Axis ATR8 SCARA, Brooks Acutran ATR7 ATM, Brooks Magnatran8 QuadraFly VTM, Brooks Razor (Series 9 ATR) 300 mm, Brooks Reliance ATM for NOVELLUS, RORZE RR732L2722, RORZE RR410L3802 and the Genmark GB Robot.
 
@@ -109,10 +111,61 @@ Also in the current sourcing list: FANUC M-410iC/185 (palletizing), FANUC M-710i
 - How is payment handled? — Payment terms are stated in the proforma invoice for each order. Shipment is arranged once the agreed terms are met.
 
 ## Pages
-- https://robosvex.com/ — single-page catalog and contact
-- https://robosvex.com/#industrial-robots
-- https://robosvex.com/#cobots
-- https://robosvex.com/#spare-parts
+- https://robosvex.com/ — main catalog and contact
+- Category pages
+  - https://robosvex.com/robots/ — Industrial Robots (31)
+  - https://robosvex.com/cobots/ — Cobots (3)
+  - https://robosvex.com/spare-parts/ — Spare Parts (4)
+  - https://robosvex.com/consumables/ — Maintenance Consumables (8)
+- Product pages (46)
+  - FANUC M-10iD/12 — https://robosvex.com/catalog/fanuc-m-10id-12/
+  - FANUC M-10iA/7L (R-30iB) — https://robosvex.com/catalog/fanuc-m-10ia-7l-r-30ib/
+  - FANUC R-2000iC/210F — https://robosvex.com/catalog/fanuc-r-2000ic-210f/
+  - ABB IRB 4600 — https://robosvex.com/catalog/abb-irb-4600/
+  - KUKA KR 500 R2830 (KR C4) — https://robosvex.com/catalog/kuka-kr-500-r2830-kr-c4/
+  - YASKAWA MOTOMAN GP8 — https://robosvex.com/catalog/yaskawa-motoman-gp8/
+  - ABB IRB 6700 — https://robosvex.com/catalog/abb-irb-6700/
+  - FANUC R-2000iB/210F — https://robosvex.com/catalog/fanuc-r-2000ib-210f/
+  - FANUC M-16i — https://robosvex.com/catalog/fanuc-m-16i/
+  - FANUC M-710i — https://robosvex.com/catalog/fanuc-m-710i/
+  - FANUC M-900iB / M-900iA — https://robosvex.com/catalog/fanuc-m-900ib-m-900ia/
+  - KAWASAKI CX210L — https://robosvex.com/catalog/kawasaki-cx210l/
+  - MITSUBISHI RV-4FLC-1D1-S19 — https://robosvex.com/catalog/mitsubishi-rv-4flc-1d1-s19/
+  - YASKAWA GP180-120 (DX200) — https://robosvex.com/catalog/yaskawa-gp180-120-dx200/
+  - YASKAWA MH5 (DX100) — https://robosvex.com/catalog/yaskawa-mh5-dx100/
+  - NACHI AW10-60 — https://robosvex.com/catalog/nachi-aw10-60/
+  - MITSUBISHI RV-2SQ — https://robosvex.com/catalog/mitsubishi-rv-2sq/
+  - FANUC M-421iA (R-J3iC) — https://robosvex.com/catalog/fanuc-m-421ia-r-j3ic/
+  - FANUC S-420iW — https://robosvex.com/catalog/fanuc-s-420iw/
+  - HYUNDAI Arc welding robot — https://robosvex.com/catalog/hyundai-arc-welding-robot/
+  - HYUNDAI Spot welding robot — https://robosvex.com/catalog/hyundai-spot-welding-robot/
+  - PANASONIC WG3 1400 — https://robosvex.com/catalog/panasonic-wg3-1400/
+  - FANUC Palletizing package — https://robosvex.com/catalog/fanuc-palletizing-package/
+  - KAWASAKI 3NT520B-A001 — https://robosvex.com/catalog/kawasaki-3nt520b-a001/
+  - YASKAWA XU-RC845M-C01 — https://robosvex.com/catalog/yaskawa-xu-rc845m-c01/
+  - Brooks Magnatran7 Series8 VTR — https://robosvex.com/catalog/brooks-magnatran7-series8-vtr/
+  - KAWASAKI 3NS420B-C003 — https://robosvex.com/catalog/kawasaki-3ns420b-c003/
+  - YASKAWA XU-RC845M-A02 — https://robosvex.com/catalog/yaskawa-xu-rc845m-a02/
+  - TAZMO ET502A-WSNE — https://robosvex.com/catalog/tazmo-et502a-wsne/
+  - TEL VESTA — https://robosvex.com/catalog/tel-vesta/
+  - RORZE RR717L1521 — https://robosvex.com/catalog/rorze-rr717l1521/
+  - DOOSAN A0912 — https://robosvex.com/catalog/doosan-a0912/
+  - Universal Robots UR5e + RG2 gripper — https://robosvex.com/catalog/universal-robots-ur5e-rg2-gripper/
+  - DOOSAN Cobot arm set — RB-850 / TM-12 / TM-14 / FR-5 — https://robosvex.com/catalog/doosan-cobot-arm-set-rb-850-tm-12-tm-14-fr-5/
+  - HYUNDAI WIA SUB04 — https://robosvex.com/catalog/hyundai-wia-sub04/
+  - Brooks Fusion Controller — https://robosvex.com/catalog/brooks-fusion-controller/
+  - DYNAMIXEL Actuators & maintenance kit items — https://robosvex.com/catalog/dynamixel-actuators-maintenance-kit-items/
+  - Brooks Magnatran7 LeapFrog — https://robosvex.com/catalog/brooks-magnatran7-leapfrog-arm-assembly/
+  - Strain-wave (harmonic) reducer unit — https://robosvex.com/catalog/strain-wave-harmonic-reducer-unit/
+  - RV (cycloidal) reducer unit — https://robosvex.com/catalog/rv-cycloidal-reducer-unit/
+  - Encoder backup battery pack — https://robosvex.com/catalog/encoder-backup-battery-pack/
+  - Robot joint grease — https://robosvex.com/catalog/robot-joint-grease/
+  - 3D LiDAR sensor — https://robosvex.com/catalog/3d-lidar-sensor/
+  - AGV / AMR battery pack — https://robosvex.com/catalog/agv-amr-battery-pack/
+  - DYNAMIXEL X430-210 gear & bearing set — https://robosvex.com/catalog/dynamixel-x430-210-gear-bearing-set/
+  - DYNAMIXEL maintenance kit (bundle) — https://robosvex.com/catalog/dynamixel-maintenance-kit-bundle/
+- https://robosvex.com/#categories
+- https://robosvex.com/#catalog
 - https://robosvex.com/#export
 - https://robosvex.com/#faq
 - https://robosvex.com/#contact

@@ -265,7 +265,6 @@
   table.cat td.payload, table.cat td.year { white-space: nowrap; font-variant-numeric: tabular-nums; }
   table.cat td.app { color: var(--ink-soft); }
   table.cat td.price { white-space: nowrap; color: var(--ink); font-size: 13px; }
-  table.cat td.price span { display: inline-block; border-bottom: 1px solid var(--line-strong); padding-bottom: 1px; }
   table.cat th.pic-h { width: 92px; }
   table.cat td.pic { width: 92px; padding-right: 4px; }
   table.cat td.pic img { display: block; width: 72px; height: 54px; object-fit: cover; border: 1px solid var(--line); border-radius: 3px; background: #fff; }
@@ -320,6 +319,20 @@
   /* Guide link */
   .guide-link { margin: 26px 0 0; }
   .guide-link a { font-size: 15px; color: var(--ink); text-underline-offset: 3px; }
+
+
+  /* Detail / category links (2026-12-31) */
+  .block-link { margin: 8px 0 0; font-size: 13.5px; }
+  .block-link a { color: var(--ink); text-underline-offset: 3px; }
+  .block-link a:hover, .block-link a:focus-visible { border-bottom: 1px solid var(--ink); }
+  .cat-links { margin: 18px 0 0; font-size: 14px; color: var(--muted); display: flex; flex-wrap: wrap; gap: 6px 18px; }
+  .cat-links a { color: var(--ink); text-decoration: none; border-bottom: 1px solid var(--line-strong); padding-bottom: 1px; }
+  .cat-links a:hover, .cat-links a:focus-visible { border-bottom-color: var(--ink); }
+  table.cat td.model a { color: inherit; text-decoration: none; border-bottom: 1px solid var(--line-strong); }
+  table.cat td.model a:hover, table.cat td.model a:focus-visible { border-bottom-color: var(--ink); }
+  table.cat td.pic a { display: block; }
+  table.cat td.price a.row-link { display: inline-block; color: var(--ink); text-decoration: none; border-bottom: 1px solid var(--line-strong); padding-bottom: 1px; }
+  table.cat td.price a.row-link:hover, table.cat td.price a.row-link:focus-visible { border-bottom-color: var(--ink); }
 
   @media (max-width: 960px) {
     .hero-grid { grid-template-columns: 1fr; gap: 32px; }
@@ -426,7 +439,7 @@
       </div>
 
       <div class="cards">
-        <a class="card" href="#industrial-robots">
+        <a class="card" href="/robots/">
           <span class="card-media">
             <img src="img/robots/card-industrial.webp" alt="Representative studio photo: six-axis articulated industrial robot arm" width="960" height="640" loading="lazy" decoding="async">
             <span class="card-num">01</span>
@@ -436,7 +449,7 @@
           <span class="card-link"><span>View models</span><span aria-hidden="true">→</span></span>
         </a>
 
-        <a class="card" href="#cobots">
+        <a class="card" href="/cobots/">
           <span class="card-media">
             <img src="img/robots/card-cobots.webp" alt="Representative studio photo: collaborative robot arm (cobot) with gripper" width="960" height="640" loading="lazy" decoding="async">
             <span class="card-num">02</span>
@@ -446,7 +459,7 @@
           <span class="card-link"><span>View models</span><span aria-hidden="true">→</span></span>
         </a>
 
-        <a class="card" href="#spare-parts">
+        <a class="card" href="/spare-parts/">
           <span class="card-media">
             <img src="img/robots/card-spare-parts.webp" alt="Representative studio photo: robot servo motor, harmonic-drive reducer, teach pendant and controller cabinet" width="960" height="640" loading="lazy" decoding="async">
             <span class="card-num">03</span>
@@ -467,6 +480,7 @@
         </a>
       </div>
       <p class="photo-note cards-note">*Representative studio photo. Actual nameplate, condition, and unit photos are provided upon quotation.</p>
+      <p class="cat-links" aria-label="Category pages"><a href="/robots/">Industrial Robots — 31 models</a><a href="/cobots/">Cobots — 3 models</a><a href="/spare-parts/">Spare Parts — 4 items</a><a href="/consumables/">Maintenance Consumables — 8 items</a></p>
     </div>
   </section>
 
@@ -479,6 +493,7 @@
       </div>
 
       <h3 class="block-title" id="industrial-robots">Industrial Robots</h3>
+      <p class="block-link"><a href="/robots/">View the Industrial Robots category page (31 models) →</a></p>
 
       <h4 class="sub-title">Six-axis articulated</h4>
       <div class="table-wrap">
@@ -489,166 +504,166 @@
           </thead>
           <tbody>
             <tr>
-              <td class="pic"><img src="img/robots/sixaxis-articulated.webp" alt="Representative studio photo: six-axis articulated industrial robot" width="480" height="360" loading="lazy" decoding="async"></td>
+              <td class="pic"><a href="/catalog/fanuc-m-10id-12/"><img src="img/robots/sixaxis-articulated.webp" alt="Representative studio photo: six-axis articulated industrial robot" width="480" height="360" loading="lazy" decoding="async"></a></td>
               <td class="brand" data-label="Brand">FANUC</td>
-              <td class="model" data-label="Model">M-10iD/12</td>
+              <td class="model" data-label="Model"><a href="/catalog/fanuc-m-10id-12/">M-10iD/12</a></td>
               <td class="payload" data-label="Payload">12 kg</td>
               <td class="app" data-label="Configuration / application">Six-axis articulated, with camera</td>
               <td class="year" data-label="Year">TBC</td>
-              <td class="price" data-label="Price"><span>Price on request</span></td>
+              <td class="price" data-label="Price"><a class="row-link" href="/catalog/fanuc-m-10id-12/">Price on request <span aria-hidden="true">→</span></a></td>
             </tr>
             <tr>
-              <td class="pic"><img src="img/robots/sixaxis-articulated.webp" alt="Representative studio photo: six-axis articulated industrial robot" width="480" height="360" loading="lazy" decoding="async"></td>
+              <td class="pic"><a href="/catalog/fanuc-m-10ia-7l-r-30ib/"><img src="img/robots/sixaxis-articulated.webp" alt="Representative studio photo: six-axis articulated industrial robot" width="480" height="360" loading="lazy" decoding="async"></a></td>
               <td class="brand" data-label="Brand">FANUC</td>
-              <td class="model" data-label="Model">M-10iA/7L (R-30iB)</td>
+              <td class="model" data-label="Model"><a href="/catalog/fanuc-m-10ia-7l-r-30ib/">M-10iA/7L (R-30iB)</a></td>
               <td class="payload" data-label="Payload">7 kg · 1,633 mm reach</td>
               <td class="app" data-label="Configuration / application">Six-axis articulated, long arm</td>
               <td class="year" data-label="Year">2018</td>
-              <td class="price" data-label="Price"><span>Price on request</span></td>
+              <td class="price" data-label="Price"><a class="row-link" href="/catalog/fanuc-m-10ia-7l-r-30ib/">Price on request <span aria-hidden="true">→</span></a></td>
             </tr>
             <tr>
-              <td class="pic"><img src="img/robots/sixaxis-heavy.webp" alt="Representative studio photo: heavy-duty six-axis industrial robot" width="480" height="360" loading="lazy" decoding="async"></td>
+              <td class="pic"><a href="/catalog/fanuc-r-2000ic-210f/"><img src="img/robots/sixaxis-heavy.webp" alt="Representative studio photo: heavy-duty six-axis industrial robot" width="480" height="360" loading="lazy" decoding="async"></a></td>
               <td class="brand" data-label="Brand">FANUC</td>
-              <td class="model" data-label="Model">R-2000iC/210F</td>
+              <td class="model" data-label="Model"><a href="/catalog/fanuc-r-2000ic-210f/">R-2000iC/210F</a></td>
               <td class="payload" data-label="Payload">210 kg</td>
               <td class="app" data-label="Configuration / application">Heavy-duty six-axis, handling and palletizing</td>
               <td class="year" data-label="Year">TBC</td>
-              <td class="price" data-label="Price"><span>Price on request</span></td>
+              <td class="price" data-label="Price"><a class="row-link" href="/catalog/fanuc-r-2000ic-210f/">Price on request <span aria-hidden="true">→</span></a></td>
             </tr>
             <tr>
-              <td class="pic"><img src="img/robots/sixaxis-articulated.webp" alt="Representative studio photo: six-axis articulated industrial robot" width="480" height="360" loading="lazy" decoding="async"></td>
+              <td class="pic"><a href="/catalog/abb-irb-4600/"><img src="img/robots/sixaxis-articulated.webp" alt="Representative studio photo: six-axis articulated industrial robot" width="480" height="360" loading="lazy" decoding="async"></a></td>
               <td class="brand" data-label="Brand">ABB</td>
-              <td class="model" data-label="Model">IRB 4600</td>
+              <td class="model" data-label="Model"><a href="/catalog/abb-irb-4600/">IRB 4600</a></td>
               <td class="payload" data-label="Payload">20–60 kg</td>
               <td class="app" data-label="Configuration / application">Six-axis articulated</td>
               <td class="year" data-label="Year">TBC</td>
-              <td class="price" data-label="Price"><span>Price on request</span></td>
+              <td class="price" data-label="Price"><a class="row-link" href="/catalog/abb-irb-4600/">Price on request <span aria-hidden="true">→</span></a></td>
             </tr>
             <tr>
-              <td class="pic"><img src="img/robots/sixaxis-heavy.webp" alt="Representative studio photo: heavy-duty six-axis industrial robot" width="480" height="360" loading="lazy" decoding="async"></td>
+              <td class="pic"><a href="/catalog/kuka-kr-500-r2830-kr-c4/"><img src="img/robots/sixaxis-heavy.webp" alt="Representative studio photo: heavy-duty six-axis industrial robot" width="480" height="360" loading="lazy" decoding="async"></a></td>
               <td class="brand" data-label="Brand">KUKA</td>
-              <td class="model" data-label="Model">KR 500 R2830 (KR C4)</td>
+              <td class="model" data-label="Model"><a href="/catalog/kuka-kr-500-r2830-kr-c4/">KR 500 R2830 (KR C4)</a></td>
               <td class="payload" data-label="Payload">500 kg</td>
               <td class="app" data-label="Configuration / application">Heavy-duty six-axis</td>
               <td class="year" data-label="Year">TBC</td>
-              <td class="price" data-label="Price"><span>Price on request</span></td>
+              <td class="price" data-label="Price"><a class="row-link" href="/catalog/kuka-kr-500-r2830-kr-c4/">Price on request <span aria-hidden="true">→</span></a></td>
             </tr>
             <tr>
-              <td class="pic"><img src="img/robots/sixaxis-articulated.webp" alt="Representative studio photo: six-axis articulated industrial robot" width="480" height="360" loading="lazy" decoding="async"></td>
+              <td class="pic"><a href="/catalog/yaskawa-motoman-gp8/"><img src="img/robots/sixaxis-articulated.webp" alt="Representative studio photo: six-axis articulated industrial robot" width="480" height="360" loading="lazy" decoding="async"></a></td>
               <td class="brand" data-label="Brand">YASKAWA</td>
-              <td class="model" data-label="Model">MOTOMAN GP8</td>
+              <td class="model" data-label="Model"><a href="/catalog/yaskawa-motoman-gp8/">MOTOMAN GP8</a></td>
               <td class="payload" data-label="Payload">8 kg · 727 mm reach</td>
               <td class="app" data-label="Configuration / application">Six-axis articulated, with controller and pendant</td>
               <td class="year" data-label="Year">2020</td>
-              <td class="price" data-label="Price"><span>Price on request</span></td>
+              <td class="price" data-label="Price"><a class="row-link" href="/catalog/yaskawa-motoman-gp8/">Price on request <span aria-hidden="true">→</span></a></td>
             </tr>
                       <tr>
-              <td class="pic"><img src="img/robots/sixaxis-heavy.webp" alt="Representative studio photo: heavy-duty six-axis industrial robot" width="480" height="360" loading="lazy" decoding="async"></td>
+              <td class="pic"><a href="/catalog/abb-irb-6700/"><img src="img/robots/sixaxis-heavy.webp" alt="Representative studio photo: heavy-duty six-axis industrial robot" width="480" height="360" loading="lazy" decoding="async"></a></td>
               <td class="brand" data-label="Brand">ABB</td>
-              <td class="model" data-label="Model">IRB 6700</td>
+              <td class="model" data-label="Model"><a href="/catalog/abb-irb-6700/">IRB 6700</a></td>
               <td class="payload" data-label="Payload">150–300 kg</td>
               <td class="app" data-label="Configuration / application">Heavy-duty six-axis articulated</td>
               <td class="year" data-label="Year">TBC</td>
-              <td class="price" data-label="Price"><span>Price on request</span></td>
+              <td class="price" data-label="Price"><a class="row-link" href="/catalog/abb-irb-6700/">Price on request <span aria-hidden="true">→</span></a></td>
             </tr>
             <tr>
-              <td class="pic"><img src="img/robots/sixaxis-heavy.webp" alt="Representative studio photo: heavy-duty six-axis industrial robot" width="480" height="360" loading="lazy" decoding="async"></td>
+              <td class="pic"><a href="/catalog/fanuc-r-2000ib-210f/"><img src="img/robots/sixaxis-heavy.webp" alt="Representative studio photo: heavy-duty six-axis industrial robot" width="480" height="360" loading="lazy" decoding="async"></a></td>
               <td class="brand" data-label="Brand">FANUC</td>
-              <td class="model" data-label="Model">R-2000iB/210F</td>
+              <td class="model" data-label="Model"><a href="/catalog/fanuc-r-2000ib-210f/">R-2000iB/210F</a></td>
               <td class="payload" data-label="Payload">210 kg</td>
               <td class="app" data-label="Configuration / application">Heavy-duty six-axis articulated</td>
               <td class="year" data-label="Year">TBC</td>
-              <td class="price" data-label="Price"><span>Price on request</span></td>
+              <td class="price" data-label="Price"><a class="row-link" href="/catalog/fanuc-r-2000ib-210f/">Price on request <span aria-hidden="true">→</span></a></td>
             </tr>
             <tr>
-              <td class="pic"><img src="img/robots/sixaxis-articulated.webp" alt="Representative studio photo: six-axis articulated industrial robot" width="480" height="360" loading="lazy" decoding="async"></td>
+              <td class="pic"><a href="/catalog/fanuc-m-16i/"><img src="img/robots/sixaxis-articulated.webp" alt="Representative studio photo: six-axis articulated industrial robot" width="480" height="360" loading="lazy" decoding="async"></a></td>
               <td class="brand" data-label="Brand">FANUC</td>
-              <td class="model" data-label="Model">M-16i</td>
+              <td class="model" data-label="Model"><a href="/catalog/fanuc-m-16i/">M-16i</a></td>
               <td class="payload" data-label="Payload">16 kg</td>
               <td class="app" data-label="Configuration / application">Six-axis articulated</td>
               <td class="year" data-label="Year">TBC</td>
-              <td class="price" data-label="Price"><span>Price on request</span></td>
+              <td class="price" data-label="Price"><a class="row-link" href="/catalog/fanuc-m-16i/">Price on request <span aria-hidden="true">→</span></a></td>
             </tr>
             <tr>
-              <td class="pic"><img src="img/robots/sixaxis-articulated.webp" alt="Representative studio photo: six-axis articulated industrial robot" width="480" height="360" loading="lazy" decoding="async"></td>
+              <td class="pic"><a href="/catalog/fanuc-m-710i/"><img src="img/robots/sixaxis-articulated.webp" alt="Representative studio photo: six-axis articulated industrial robot" width="480" height="360" loading="lazy" decoding="async"></a></td>
               <td class="brand" data-label="Brand">FANUC</td>
-              <td class="model" data-label="Model">M-710i</td>
+              <td class="model" data-label="Model"><a href="/catalog/fanuc-m-710i/">M-710i</a></td>
               <td class="payload" data-label="Payload">50 kg</td>
               <td class="app" data-label="Configuration / application">Six-axis articulated</td>
               <td class="year" data-label="Year">TBC</td>
-              <td class="price" data-label="Price"><span>Price on request</span></td>
+              <td class="price" data-label="Price"><a class="row-link" href="/catalog/fanuc-m-710i/">Price on request <span aria-hidden="true">→</span></a></td>
             </tr>
             <tr>
-              <td class="pic"><img src="img/robots/sixaxis-heavy.webp" alt="Representative studio photo: heavy-duty six-axis industrial robot" width="480" height="360" loading="lazy" decoding="async"></td>
+              <td class="pic"><a href="/catalog/fanuc-m-900ib-m-900ia/"><img src="img/robots/sixaxis-heavy.webp" alt="Representative studio photo: heavy-duty six-axis industrial robot" width="480" height="360" loading="lazy" decoding="async"></a></td>
               <td class="brand" data-label="Brand">FANUC</td>
-              <td class="model" data-label="Model">M-900iB / M-900iA</td>
+              <td class="model" data-label="Model"><a href="/catalog/fanuc-m-900ib-m-900ia/">M-900iB / M-900iA</a></td>
               <td class="payload" data-label="Payload">—</td>
               <td class="app" data-label="Configuration / application">Large six-axis articulated — new unit</td>
               <td class="year" data-label="Year">New</td>
-              <td class="price" data-label="Price"><span>Price on request</span></td>
+              <td class="price" data-label="Price"><a class="row-link" href="/catalog/fanuc-m-900ib-m-900ia/">Price on request <span aria-hidden="true">→</span></a></td>
             </tr>
             <tr>
-              <td class="pic"><img src="img/robots/sixaxis-heavy.webp" alt="Representative studio photo: heavy-duty six-axis industrial robot" width="480" height="360" loading="lazy" decoding="async"></td>
+              <td class="pic"><a href="/catalog/kawasaki-cx210l/"><img src="img/robots/sixaxis-heavy.webp" alt="Representative studio photo: heavy-duty six-axis industrial robot" width="480" height="360" loading="lazy" decoding="async"></a></td>
               <td class="brand" data-label="Brand">KAWASAKI</td>
-              <td class="model" data-label="Model">CX210L</td>
+              <td class="model" data-label="Model"><a href="/catalog/kawasaki-cx210l/">CX210L</a></td>
               <td class="payload" data-label="Payload">210 kg</td>
               <td class="app" data-label="Configuration / application">Six-axis articulated</td>
               <td class="year" data-label="Year">TBC</td>
-              <td class="price" data-label="Price"><span>Price on request</span></td>
+              <td class="price" data-label="Price"><a class="row-link" href="/catalog/kawasaki-cx210l/">Price on request <span aria-hidden="true">→</span></a></td>
             </tr>
             <tr>
-              <td class="pic"><img src="img/robots/sixaxis-articulated.webp" alt="Representative studio photo: six-axis articulated industrial robot" width="480" height="360" loading="lazy" decoding="async"></td>
+              <td class="pic"><a href="/catalog/mitsubishi-rv-4flc-1d1-s19/"><img src="img/robots/sixaxis-articulated.webp" alt="Representative studio photo: six-axis articulated industrial robot" width="480" height="360" loading="lazy" decoding="async"></a></td>
               <td class="brand" data-label="Brand">MITSUBISHI</td>
-              <td class="model" data-label="Model">RV-4FLC-1D1-S19</td>
+              <td class="model" data-label="Model"><a href="/catalog/mitsubishi-rv-4flc-1d1-s19/">RV-4FLC-1D1-S19</a></td>
               <td class="payload" data-label="Payload">—</td>
               <td class="app" data-label="Configuration / application">Six-axis articulated</td>
               <td class="year" data-label="Year">TBC</td>
-              <td class="price" data-label="Price"><span>Price on request</span></td>
+              <td class="price" data-label="Price"><a class="row-link" href="/catalog/mitsubishi-rv-4flc-1d1-s19/">Price on request <span aria-hidden="true">→</span></a></td>
             </tr>
             <tr>
-              <td class="pic"><img src="img/robots/sixaxis-heavy.webp" alt="Representative studio photo: heavy-duty six-axis industrial robot" width="480" height="360" loading="lazy" decoding="async"></td>
+              <td class="pic"><a href="/catalog/yaskawa-gp180-120-dx200/"><img src="img/robots/sixaxis-heavy.webp" alt="Representative studio photo: heavy-duty six-axis industrial robot" width="480" height="360" loading="lazy" decoding="async"></a></td>
               <td class="brand" data-label="Brand">YASKAWA</td>
-              <td class="model" data-label="Model">GP180-120 (DX200)</td>
+              <td class="model" data-label="Model"><a href="/catalog/yaskawa-gp180-120-dx200/">GP180-120 (DX200)</a></td>
               <td class="payload" data-label="Payload">120 kg</td>
               <td class="app" data-label="Configuration / application">Six-axis articulated — unused</td>
               <td class="year" data-label="Year">TBC</td>
-              <td class="price" data-label="Price"><span>Price on request</span></td>
+              <td class="price" data-label="Price"><a class="row-link" href="/catalog/yaskawa-gp180-120-dx200/">Price on request <span aria-hidden="true">→</span></a></td>
             </tr>
             <tr>
-              <td class="pic"><img src="img/robots/sixaxis-articulated.webp" alt="Representative studio photo: six-axis articulated industrial robot" width="480" height="360" loading="lazy" decoding="async"></td>
+              <td class="pic"><a href="/catalog/yaskawa-mh5-dx100/"><img src="img/robots/sixaxis-articulated.webp" alt="Representative studio photo: six-axis articulated industrial robot" width="480" height="360" loading="lazy" decoding="async"></a></td>
               <td class="brand" data-label="Brand">YASKAWA</td>
-              <td class="model" data-label="Model">MH5 (DX100)</td>
+              <td class="model" data-label="Model"><a href="/catalog/yaskawa-mh5-dx100/">MH5 (DX100)</a></td>
               <td class="payload" data-label="Payload">5 kg · 706 mm</td>
               <td class="app" data-label="Configuration / application">Compact six-axis — education / entry model</td>
               <td class="year" data-label="Year">TBC</td>
-              <td class="price" data-label="Price"><span>Price on request</span></td>
+              <td class="price" data-label="Price"><a class="row-link" href="/catalog/yaskawa-mh5-dx100/">Price on request <span aria-hidden="true">→</span></a></td>
             </tr>
             <tr>
-              <td class="pic"><img src="img/robots/sixaxis-articulated.webp" alt="Representative studio photo: six-axis articulated industrial robot" width="480" height="360" loading="lazy" decoding="async"></td>
+              <td class="pic"><a href="/catalog/nachi-aw10-60/"><img src="img/robots/sixaxis-articulated.webp" alt="Representative studio photo: six-axis articulated industrial robot" width="480" height="360" loading="lazy" decoding="async"></a></td>
               <td class="brand" data-label="Brand">NACHI</td>
-              <td class="model" data-label="Model">AW10-60</td>
+              <td class="model" data-label="Model"><a href="/catalog/nachi-aw10-60/">AW10-60</a></td>
               <td class="payload" data-label="Payload">—</td>
               <td class="app" data-label="Configuration / application">Handling robot</td>
               <td class="year" data-label="Year">2013</td>
-              <td class="price" data-label="Price"><span>Price on request</span></td>
+              <td class="price" data-label="Price"><a class="row-link" href="/catalog/nachi-aw10-60/">Price on request <span aria-hidden="true">→</span></a></td>
             </tr>
             <tr>
-              <td class="pic"><img src="img/robots/sixaxis-articulated.webp" alt="Representative studio photo: six-axis articulated industrial robot" width="480" height="360" loading="lazy" decoding="async"></td>
+              <td class="pic"><a href="/catalog/mitsubishi-rv-2sq/"><img src="img/robots/sixaxis-articulated.webp" alt="Representative studio photo: six-axis articulated industrial robot" width="480" height="360" loading="lazy" decoding="async"></a></td>
               <td class="brand" data-label="Brand">MITSUBISHI</td>
-              <td class="model" data-label="Model">RV-2SQ</td>
+              <td class="model" data-label="Model"><a href="/catalog/mitsubishi-rv-2sq/">RV-2SQ</a></td>
               <td class="payload" data-label="Payload">3 kg</td>
               <td class="app" data-label="Configuration / application">Six-axis articulated</td>
               <td class="year" data-label="Year">2010</td>
-              <td class="price" data-label="Price"><span>Price on request</span></td>
+              <td class="price" data-label="Price"><a class="row-link" href="/catalog/mitsubishi-rv-2sq/">Price on request <span aria-hidden="true">→</span></a></td>
             </tr>
             <tr>
-              <td class="pic"><img src="img/robots/sixaxis-articulated.webp" alt="Representative studio photo: six-axis articulated industrial robot" width="480" height="360" loading="lazy" decoding="async"></td>
+              <td class="pic"><a href="/catalog/fanuc-m-421ia-r-j3ic/"><img src="img/robots/sixaxis-articulated.webp" alt="Representative studio photo: six-axis articulated industrial robot" width="480" height="360" loading="lazy" decoding="async"></a></td>
               <td class="brand" data-label="Brand">FANUC</td>
-              <td class="model" data-label="Model">M-421iA (R-J3iC)</td>
+              <td class="model" data-label="Model"><a href="/catalog/fanuc-m-421ia-r-j3ic/">M-421iA (R-J3iC)</a></td>
               <td class="payload" data-label="Payload">—</td>
               <td class="app" data-label="Configuration / application">Six-axis articulated</td>
               <td class="year" data-label="Year">TBC</td>
-              <td class="price" data-label="Price"><span>Price on request</span></td>
+              <td class="price" data-label="Price"><a class="row-link" href="/catalog/fanuc-m-421ia-r-j3ic/">Price on request <span aria-hidden="true">→</span></a></td>
             </tr>
           </tbody>
         </table>
@@ -663,40 +678,40 @@
           </thead>
           <tbody>
             <tr>
-              <td class="pic"><img src="img/robots/welding-robot.webp" alt="Representative studio photo: six-axis arc-welding robot arm with welding torch" width="480" height="360" loading="lazy" decoding="async"></td>
+              <td class="pic"><a href="/catalog/fanuc-s-420iw/"><img src="img/robots/welding-robot.webp" alt="Representative studio photo: six-axis arc-welding robot arm with welding torch" width="480" height="360" loading="lazy" decoding="async"></a></td>
               <td class="brand" data-label="Brand">FANUC</td>
-              <td class="model" data-label="Model">S-420iW</td>
+              <td class="model" data-label="Model"><a href="/catalog/fanuc-s-420iw/">S-420iW</a></td>
               <td class="payload" data-label="Payload">160 kg</td>
               <td class="app" data-label="Configuration / application">Spot-welding robot</td>
               <td class="year" data-label="Year">1998</td>
-              <td class="price" data-label="Price"><span>Price on request</span></td>
+              <td class="price" data-label="Price"><a class="row-link" href="/catalog/fanuc-s-420iw/">Price on request <span aria-hidden="true">→</span></a></td>
             </tr>
             <tr>
-              <td class="pic"><img src="img/robots/welding-robot.webp" alt="Representative studio photo: six-axis arc-welding robot arm with welding torch" width="480" height="360" loading="lazy" decoding="async"></td>
+              <td class="pic"><a href="/catalog/hyundai-arc-welding-robot/"><img src="img/robots/welding-robot.webp" alt="Representative studio photo: six-axis arc-welding robot arm with welding torch" width="480" height="360" loading="lazy" decoding="async"></a></td>
               <td class="brand" data-label="Brand">HYUNDAI</td>
-              <td class="model" data-label="Model">Arc welding robot</td>
+              <td class="model" data-label="Model"><a href="/catalog/hyundai-arc-welding-robot/">Arc welding robot</a></td>
               <td class="payload" data-label="Payload">—</td>
               <td class="app" data-label="Configuration / application">Arc-welding robot</td>
               <td class="year" data-label="Year">2017</td>
-              <td class="price" data-label="Price"><span>Price on request</span></td>
+              <td class="price" data-label="Price"><a class="row-link" href="/catalog/hyundai-arc-welding-robot/">Price on request <span aria-hidden="true">→</span></a></td>
             </tr>
                       <tr>
-              <td class="pic"><img src="img/robots/welding-robot.webp" alt="Representative studio photo: six-axis arc-welding robot arm with welding torch" width="480" height="360" loading="lazy" decoding="async"></td>
+              <td class="pic"><a href="/catalog/hyundai-spot-welding-robot/"><img src="img/robots/welding-robot.webp" alt="Representative studio photo: six-axis arc-welding robot arm with welding torch" width="480" height="360" loading="lazy" decoding="async"></a></td>
               <td class="brand" data-label="Brand">HYUNDAI</td>
-              <td class="model" data-label="Model">Spot welding robot</td>
+              <td class="model" data-label="Model"><a href="/catalog/hyundai-spot-welding-robot/">Spot welding robot</a></td>
               <td class="payload" data-label="Payload">—</td>
               <td class="app" data-label="Configuration / application">Spot-welding robot</td>
               <td class="year" data-label="Year">2020</td>
-              <td class="price" data-label="Price"><span>Price on request</span></td>
+              <td class="price" data-label="Price"><a class="row-link" href="/catalog/hyundai-spot-welding-robot/">Price on request <span aria-hidden="true">→</span></a></td>
             </tr>
             <tr>
-              <td class="pic"><img src="img/robots/welding-robot.webp" alt="Representative studio photo: six-axis arc-welding robot arm with welding torch" width="480" height="360" loading="lazy" decoding="async"></td>
+              <td class="pic"><a href="/catalog/panasonic-wg3-1400/"><img src="img/robots/welding-robot.webp" alt="Representative studio photo: six-axis arc-welding robot arm with welding torch" width="480" height="360" loading="lazy" decoding="async"></a></td>
               <td class="brand" data-label="Brand">PANASONIC</td>
-              <td class="model" data-label="Model">WG3 1400</td>
+              <td class="model" data-label="Model"><a href="/catalog/panasonic-wg3-1400/">WG3 1400</a></td>
               <td class="payload" data-label="Payload">—</td>
               <td class="app" data-label="Configuration / application">Arc-welding robot</td>
               <td class="year" data-label="Year">TBC</td>
-              <td class="price" data-label="Price"><span>Price on request</span></td>
+              <td class="price" data-label="Price"><a class="row-link" href="/catalog/panasonic-wg3-1400/">Price on request <span aria-hidden="true">→</span></a></td>
             </tr>
           </tbody>
         </table>
@@ -710,13 +725,13 @@
           </thead>
           <tbody>
             <tr>
-              <td class="pic"><img src="img/robots/palletizing-robot.webp" alt="Representative studio photo: palletizing robot arm with vacuum gripper over cartons" width="480" height="360" loading="lazy" decoding="async"></td>
+              <td class="pic"><a href="/catalog/fanuc-palletizing-package/"><img src="img/robots/palletizing-robot.webp" alt="Representative studio photo: palletizing robot arm with vacuum gripper over cartons" width="480" height="360" loading="lazy" decoding="async"></a></td>
               <td class="brand" data-label="Brand">FANUC</td>
-              <td class="model" data-label="Model">Palletizing package</td>
+              <td class="model" data-label="Model"><a href="/catalog/fanuc-palletizing-package/">Palletizing package</a></td>
               <td class="payload" data-label="Payload">—</td>
               <td class="app" data-label="Configuration / application">Palletizing robot package — components (robot, controller, gripper) confirmed on request</td>
               <td class="year" data-label="Year">TBC</td>
-              <td class="price" data-label="Price"><span>Price on request</span></td>
+              <td class="price" data-label="Price"><a class="row-link" href="/catalog/fanuc-palletizing-package/">Price on request <span aria-hidden="true">→</span></a></td>
             </tr>
           </tbody>
         </table>
@@ -732,82 +747,83 @@
           </thead>
           <tbody>
             <tr>
-              <td class="pic"><img src="img/robots/wafer-robot.webp" alt="Representative studio photo: semiconductor wafer-handling robot" width="480" height="360" loading="lazy" decoding="async"></td>
+              <td class="pic"><a href="/catalog/kawasaki-3nt520b-a001/"><img src="img/robots/wafer-robot.webp" alt="Representative studio photo: semiconductor wafer-handling robot" width="480" height="360" loading="lazy" decoding="async"></a></td>
               <td class="brand" data-label="Brand">KAWASAKI</td>
-              <td class="model" data-label="Model">3NT520B-A001</td>
+              <td class="model" data-label="Model"><a href="/catalog/kawasaki-3nt520b-a001/">3NT520B-A001</a></td>
               <td class="payload" data-label="Payload">—</td>
               <td class="app" data-label="Configuration / application">Wafer-handling robot with aligner</td>
               <td class="year" data-label="Year">TBC</td>
-              <td class="price" data-label="Price"><span>Price on request</span></td>
+              <td class="price" data-label="Price"><a class="row-link" href="/catalog/kawasaki-3nt520b-a001/">Price on request <span aria-hidden="true">→</span></a></td>
             </tr>
             <tr>
-              <td class="pic"><img src="img/robots/wafer-robot.webp" alt="Representative studio photo: semiconductor wafer-handling robot" width="480" height="360" loading="lazy" decoding="async"></td>
+              <td class="pic"><a href="/catalog/yaskawa-xu-rc845m-c01/"><img src="img/robots/wafer-robot.webp" alt="Representative studio photo: semiconductor wafer-handling robot" width="480" height="360" loading="lazy" decoding="async"></a></td>
               <td class="brand" data-label="Brand">YASKAWA</td>
-              <td class="model" data-label="Model">XU-RC845M-C01</td>
+              <td class="model" data-label="Model"><a href="/catalog/yaskawa-xu-rc845m-c01/">XU-RC845M-C01</a></td>
               <td class="payload" data-label="Payload">—</td>
               <td class="app" data-label="Configuration / application">Wafer-handling robot, edge grip and mapping</td>
               <td class="year" data-label="Year">TBC</td>
-              <td class="price" data-label="Price"><span>Price on request</span></td>
+              <td class="price" data-label="Price"><a class="row-link" href="/catalog/yaskawa-xu-rc845m-c01/">Price on request <span aria-hidden="true">→</span></a></td>
             </tr>
             <tr>
-              <td class="pic"><img src="img/robots/wafer-robot.webp" alt="Representative studio photo: semiconductor wafer-handling robot" width="480" height="360" loading="lazy" decoding="async"></td>
+              <td class="pic"><a href="/catalog/brooks-magnatran7-series8-vtr/"><img src="img/robots/wafer-robot.webp" alt="Representative studio photo: semiconductor wafer-handling robot" width="480" height="360" loading="lazy" decoding="async"></a></td>
               <td class="brand" data-label="Brand">Brooks</td>
-              <td class="model" data-label="Model">Magnatran7 Series8 VTR</td>
+              <td class="model" data-label="Model"><a href="/catalog/brooks-magnatran7-series8-vtr/">Magnatran7 Series8 VTR</a></td>
               <td class="payload" data-label="Payload">—</td>
               <td class="app" data-label="Configuration / application">Vacuum wafer-transfer robot</td>
               <td class="year" data-label="Year">TBC</td>
-              <td class="price" data-label="Price"><span>Price on request</span></td>
+              <td class="price" data-label="Price"><a class="row-link" href="/catalog/brooks-magnatran7-series8-vtr/">Price on request <span aria-hidden="true">→</span></a></td>
             </tr>
                       <tr>
-              <td class="pic"><img src="img/robots/wafer-robot.webp" alt="Representative studio photo: semiconductor wafer-handling robot" width="480" height="360" loading="lazy" decoding="async"></td>
+              <td class="pic"><a href="/catalog/kawasaki-3ns420b-c003/"><img src="img/robots/wafer-robot.webp" alt="Representative studio photo: semiconductor wafer-handling robot" width="480" height="360" loading="lazy" decoding="async"></a></td>
               <td class="brand" data-label="Brand">KAWASAKI</td>
-              <td class="model" data-label="Model">3NS420B-C003</td>
+              <td class="model" data-label="Model"><a href="/catalog/kawasaki-3ns420b-c003/">3NS420B-C003</a></td>
               <td class="payload" data-label="Payload">—</td>
               <td class="app" data-label="Configuration / application">ATM wafer-transfer robot</td>
               <td class="year" data-label="Year">TBC</td>
-              <td class="price" data-label="Price"><span>Price on request</span></td>
+              <td class="price" data-label="Price"><a class="row-link" href="/catalog/kawasaki-3ns420b-c003/">Price on request <span aria-hidden="true">→</span></a></td>
             </tr>
             <tr>
-              <td class="pic"><img src="img/robots/wafer-robot.webp" alt="Representative studio photo: semiconductor wafer-handling robot" width="480" height="360" loading="lazy" decoding="async"></td>
+              <td class="pic"><a href="/catalog/yaskawa-xu-rc845m-a02/"><img src="img/robots/wafer-robot.webp" alt="Representative studio photo: semiconductor wafer-handling robot" width="480" height="360" loading="lazy" decoding="async"></a></td>
               <td class="brand" data-label="Brand">YASKAWA</td>
-              <td class="model" data-label="Model">XU-RC845M-A02</td>
+              <td class="model" data-label="Model"><a href="/catalog/yaskawa-xu-rc845m-a02/">XU-RC845M-A02</a></td>
               <td class="payload" data-label="Payload">—</td>
               <td class="app" data-label="Configuration / application">Wafer-handling robot — vacuum grip</td>
               <td class="year" data-label="Year">TBC</td>
-              <td class="price" data-label="Price"><span>Price on request</span></td>
+              <td class="price" data-label="Price"><a class="row-link" href="/catalog/yaskawa-xu-rc845m-a02/">Price on request <span aria-hidden="true">→</span></a></td>
             </tr>
             <tr>
-              <td class="pic"><img src="img/robots/wafer-robot.webp" alt="Representative studio photo: semiconductor wafer-handling robot" width="480" height="360" loading="lazy" decoding="async"></td>
+              <td class="pic"><a href="/catalog/tazmo-et502a-wsne/"><img src="img/robots/wafer-robot.webp" alt="Representative studio photo: semiconductor wafer-handling robot" width="480" height="360" loading="lazy" decoding="async"></a></td>
               <td class="brand" data-label="Brand">TAZMO</td>
-              <td class="model" data-label="Model">ET502A-WSNE</td>
+              <td class="model" data-label="Model"><a href="/catalog/tazmo-et502a-wsne/">ET502A-WSNE</a></td>
               <td class="payload" data-label="Payload">—</td>
               <td class="app" data-label="Configuration / application">Wafer-handling robot</td>
               <td class="year" data-label="Year">TBC</td>
-              <td class="price" data-label="Price"><span>Price on request</span></td>
+              <td class="price" data-label="Price"><a class="row-link" href="/catalog/tazmo-et502a-wsne/">Price on request <span aria-hidden="true">→</span></a></td>
             </tr>
             <tr>
-              <td class="pic"><img src="img/robots/wafer-robot.webp" alt="Representative studio photo: semiconductor wafer-handling robot" width="480" height="360" loading="lazy" decoding="async"></td>
+              <td class="pic"><a href="/catalog/tel-vesta/"><img src="img/robots/wafer-robot.webp" alt="Representative studio photo: semiconductor wafer-handling robot" width="480" height="360" loading="lazy" decoding="async"></a></td>
               <td class="brand" data-label="Brand">TEL</td>
-              <td class="model" data-label="Model">VESTA</td>
+              <td class="model" data-label="Model"><a href="/catalog/tel-vesta/">VESTA</a></td>
               <td class="payload" data-label="Payload">—</td>
               <td class="app" data-label="Configuration / application">Vacuum wafer-handling robot</td>
               <td class="year" data-label="Year">TBC</td>
-              <td class="price" data-label="Price"><span>Price on request</span></td>
+              <td class="price" data-label="Price"><a class="row-link" href="/catalog/tel-vesta/">Price on request <span aria-hidden="true">→</span></a></td>
             </tr>
             <tr>
-              <td class="pic"><img src="img/robots/wafer-robot.webp" alt="Representative studio photo: semiconductor wafer-handling robot" width="480" height="360" loading="lazy" decoding="async"></td>
+              <td class="pic"><a href="/catalog/rorze-rr717l1521/"><img src="img/robots/wafer-robot.webp" alt="Representative studio photo: semiconductor wafer-handling robot" width="480" height="360" loading="lazy" decoding="async"></a></td>
               <td class="brand" data-label="Brand">RORZE</td>
-              <td class="model" data-label="Model">RR717L1521</td>
+              <td class="model" data-label="Model"><a href="/catalog/rorze-rr717l1521/">RR717L1521</a></td>
               <td class="payload" data-label="Payload">—</td>
               <td class="app" data-label="Configuration / application">Wafer-handling robot with travel axis</td>
               <td class="year" data-label="Year">TBC</td>
-              <td class="price" data-label="Price"><span>Price on request</span></td>
+              <td class="price" data-label="Price"><a class="row-link" href="/catalog/rorze-rr717l1521/">Price on request <span aria-hidden="true">→</span></a></td>
             </tr>
           </tbody>
         </table>
       </div>
 
       <h3 class="block-title" id="cobots">Cobots</h3>
+      <p class="block-link"><a href="/cobots/">View the Cobots category page (3 models) →</a></p>
       <div class="table-wrap" style="margin-top:14px">
         <table class="cat">
           <caption>Cobots — collaborative robots</caption>
@@ -816,37 +832,38 @@
           </thead>
           <tbody>
             <tr>
-              <td class="pic"><img src="img/robots/cobot-arm.webp" alt="Representative studio photo: collaborative robot arm (cobot) with gripper" width="480" height="360" loading="lazy" decoding="async"></td>
+              <td class="pic"><a href="/catalog/doosan-a0912/"><img src="img/robots/cobot-arm.webp" alt="Representative studio photo: collaborative robot arm (cobot) with gripper" width="480" height="360" loading="lazy" decoding="async"></a></td>
               <td class="brand" data-label="Brand">DOOSAN</td>
-              <td class="model" data-label="Model">A0912</td>
+              <td class="model" data-label="Model"><a href="/catalog/doosan-a0912/">A0912</a></td>
               <td class="payload" data-label="Payload">9 kg</td>
               <td class="app" data-label="Configuration / application">Collaborative robot</td>
               <td class="year" data-label="Year">2024</td>
-              <td class="price" data-label="Price"><span>Price on request</span></td>
+              <td class="price" data-label="Price"><a class="row-link" href="/catalog/doosan-a0912/">Price on request <span aria-hidden="true">→</span></a></td>
             </tr>
             <tr>
-              <td class="pic"><img src="img/robots/cobot-arm.webp" alt="Representative studio photo: collaborative robot arm (cobot) with gripper" width="480" height="360" loading="lazy" decoding="async"></td>
+              <td class="pic"><a href="/catalog/universal-robots-ur5e-rg2-gripper/"><img src="img/robots/cobot-arm.webp" alt="Representative studio photo: collaborative robot arm (cobot) with gripper" width="480" height="360" loading="lazy" decoding="async"></a></td>
               <td class="brand" data-label="Brand">Universal Robots</td>
-              <td class="model" data-label="Model">UR5e + RG2 gripper</td>
+              <td class="model" data-label="Model"><a href="/catalog/universal-robots-ur5e-rg2-gripper/">UR5e + RG2 gripper</a></td>
               <td class="payload" data-label="Payload">5 kg</td>
               <td class="app" data-label="Configuration / application">Collaborative robot with gripper</td>
               <td class="year" data-label="Year">2019</td>
-              <td class="price" data-label="Price"><span>Price on request</span></td>
+              <td class="price" data-label="Price"><a class="row-link" href="/catalog/universal-robots-ur5e-rg2-gripper/">Price on request <span aria-hidden="true">→</span></a></td>
             </tr>
                       <tr>
-              <td class="pic"><img src="img/robots/cobot-arm.webp" alt="Representative studio photo: collaborative robot arm (cobot) with gripper" width="480" height="360" loading="lazy" decoding="async"></td>
+              <td class="pic"><a href="/catalog/doosan-cobot-arm-set-rb-850-tm-12-tm-14-fr-5/"><img src="img/robots/cobot-arm.webp" alt="Representative studio photo: collaborative robot arm (cobot) with gripper" width="480" height="360" loading="lazy" decoding="async"></a></td>
               <td class="brand" data-label="Brand">DOOSAN</td>
-              <td class="model" data-label="Model">Cobot arm set — RB-850 / TM-12 / TM-14 / FR-5</td>
+              <td class="model" data-label="Model"><a href="/catalog/doosan-cobot-arm-set-rb-850-tm-12-tm-14-fr-5/">Cobot arm set — RB-850 / TM-12 / TM-14 / FR-5</a></td>
               <td class="payload" data-label="Payload">—</td>
               <td class="app" data-label="Configuration / application">Collaborative robot arms (four models) with grippers — set</td>
               <td class="year" data-label="Year">TBC</td>
-              <td class="price" data-label="Price"><span>Price on request</span></td>
+              <td class="price" data-label="Price"><a class="row-link" href="/catalog/doosan-cobot-arm-set-rb-850-tm-12-tm-14-fr-5/">Price on request <span aria-hidden="true">→</span></a></td>
             </tr>
           </tbody>
         </table>
       </div>
 
       <h3 class="block-title" id="spare-parts">Spare Parts &amp; Maintenance</h3>
+      <p class="block-link"><a href="/spare-parts/">View the Spare Parts category page (4 items) →</a></p>
       <div class="table-wrap" style="margin-top:14px">
         <table class="cat">
           <caption>Spare parts and maintenance items</caption>
@@ -855,45 +872,46 @@
           </thead>
           <tbody>
             <tr>
-              <td class="pic"><img src="img/robots/spare-wrist-unit.webp" alt="Representative studio photo: spare robot wrist unit assembly" width="480" height="360" loading="lazy" decoding="async"></td>
+              <td class="pic"><a href="/catalog/hyundai-wia-sub04/"><img src="img/robots/spare-wrist-unit.webp" alt="Representative studio photo: spare robot wrist unit assembly" width="480" height="360" loading="lazy" decoding="async"></a></td>
               <td class="brand" data-label="Brand">HYUNDAI WIA</td>
-              <td class="model" data-label="Item">SUB04</td>
+              <td class="model" data-label="Item"><a href="/catalog/hyundai-wia-sub04/">SUB04</a></td>
               <td class="payload" data-label="Payload">—</td>
               <td class="app" data-label="Description">Wrist unit assembly — spare part</td>
               <td class="year" data-label="Year">—</td>
-              <td class="price" data-label="Price"><span>Price on request</span></td>
+              <td class="price" data-label="Price"><a class="row-link" href="/catalog/hyundai-wia-sub04/">Price on request <span aria-hidden="true">→</span></a></td>
             </tr>
             <tr>
-              <td class="pic"><img src="img/robots/spare-controller.webp" alt="Representative studio photo: industrial robot controller cabinet with teach pendant" width="480" height="360" loading="lazy" decoding="async"></td>
+              <td class="pic"><a href="/catalog/brooks-fusion-controller/"><img src="img/robots/spare-controller.webp" alt="Representative studio photo: industrial robot controller cabinet with teach pendant" width="480" height="360" loading="lazy" decoding="async"></a></td>
               <td class="brand" data-label="Brand">Brooks</td>
-              <td class="model" data-label="Item">Fusion Controller</td>
+              <td class="model" data-label="Item"><a href="/catalog/brooks-fusion-controller/">Fusion Controller</a></td>
               <td class="payload" data-label="Payload">—</td>
               <td class="app" data-label="Description">Robot controller for Razor-series robots — spare part</td>
               <td class="year" data-label="Year">—</td>
-              <td class="price" data-label="Price"><span>Price on request</span></td>
+              <td class="price" data-label="Price"><a class="row-link" href="/catalog/brooks-fusion-controller/">Price on request <span aria-hidden="true">→</span></a></td>
             </tr>
             <tr>
-              <td class="pic"><img src="img/robots/spare-actuator.webp" alt="Representative studio photo: compact smart servo actuator module" width="480" height="360" loading="lazy" decoding="async"></td>
+              <td class="pic"><a href="/catalog/dynamixel-actuators-maintenance-kit-items/"><img src="img/robots/spare-actuator.webp" alt="Representative studio photo: compact smart servo actuator module" width="480" height="360" loading="lazy" decoding="async"></a></td>
               <td class="brand" data-label="Brand">DYNAMIXEL</td>
-              <td class="model" data-label="Item">Actuators &amp; maintenance kit items</td>
+              <td class="model" data-label="Item"><a href="/catalog/dynamixel-actuators-maintenance-kit-items/">Actuators &amp; maintenance kit items</a></td>
               <td class="payload" data-label="Payload">—</td>
               <td class="app" data-label="Description">Used and refurbished actuators (X · MX · AX series), gear and bearing sets, horns, cables, brackets, U2D2 interface — condition stated per item</td>
               <td class="year" data-label="Year">—</td>
-              <td class="price" data-label="Price"><span>Price on request</span></td>
+              <td class="price" data-label="Price"><a class="row-link" href="/catalog/dynamixel-actuators-maintenance-kit-items/">Price on request <span aria-hidden="true">→</span></a></td>
             </tr>
                       <tr>
-              <td class="pic"><img src="img/robots/spare-arm-assembly.webp" alt="Representative studio photo: spare robot arm assembly (upper-arm link and forearm)" width="480" height="360" loading="lazy" decoding="async"></td>
+              <td class="pic"><a href="/catalog/brooks-magnatran7-leapfrog-arm-assembly/"><img src="img/robots/spare-arm-assembly.webp" alt="Representative studio photo: spare robot arm assembly (upper-arm link and forearm)" width="480" height="360" loading="lazy" decoding="async"></a></td>
               <td class="brand" data-label="Brand">Brooks</td>
-              <td class="model" data-label="Item">Magnatran7 LeapFrog</td>
+              <td class="model" data-label="Item"><a href="/catalog/brooks-magnatran7-leapfrog-arm-assembly/">Magnatran7 LeapFrog</a></td>
               <td class="payload" data-label="Payload">—</td>
               <td class="app" data-label="Description">Arm assembly for the Magnatran7 wafer robot — spare part</td>
               <td class="year" data-label="Year">—</td>
-              <td class="price" data-label="Price"><span>Price on request</span></td>
+              <td class="price" data-label="Price"><a class="row-link" href="/catalog/brooks-magnatran7-leapfrog-arm-assembly/">Price on request <span aria-hidden="true">→</span></a></td>
             </tr>
           </tbody>
         </table>
       </div>
       <h4 class="sub-title" id="consumables">Maintenance consumables &amp; compatible parts</h4>
+      <p class="block-link"><a href="/consumables/">View the Maintenance Consumables category page (8 items) →</a></p>
       <div class="table-wrap">
         <table class="cat">
           <caption>Maintenance consumables and compatible parts</caption>
@@ -902,68 +920,68 @@
           </thead>
           <tbody>
             <tr>
-              <td class="pic"><img src="img/robots/harmonic-reducer.webp" alt="Representative studio photo: strain-wave (harmonic) reducer unit" width="480" height="360" loading="lazy" decoding="async"></td>
+              <td class="pic"><a href="/catalog/strain-wave-harmonic-reducer-unit/"><img src="img/robots/harmonic-reducer.webp" alt="Representative studio photo: strain-wave (harmonic) reducer unit" width="480" height="360" loading="lazy" decoding="async"></a></td>
               <td class="brand" data-label="Item">Strain-wave (harmonic) reducer unit</td>
-              <td class="model" data-label="Category">Joint reducer</td>
+              <td class="model" data-label="Category"><a href="/catalog/strain-wave-harmonic-reducer-unit/">Joint reducer</a></td>
               <td class="app" data-label="Specification">Joint reducer for six-axis arms — frame size, ratio and mounting matched to the robot model and axis</td>
               <td class="app" data-label="Condition / supply">New and refurbished — confirmed per order</td>
-              <td class="price" data-label="Price"><span>Price on request</span></td>
+              <td class="price" data-label="Price"><a class="row-link" href="/catalog/strain-wave-harmonic-reducer-unit/">Price on request <span aria-hidden="true">→</span></a></td>
             </tr>
             <tr>
-              <td class="pic"><img src="img/robots/rv-reducer.webp" alt="Representative studio photo: RV cycloidal reducer unit" width="480" height="360" loading="lazy" decoding="async"></td>
+              <td class="pic"><a href="/catalog/rv-cycloidal-reducer-unit/"><img src="img/robots/rv-reducer.webp" alt="Representative studio photo: RV cycloidal reducer unit" width="480" height="360" loading="lazy" decoding="async"></a></td>
               <td class="brand" data-label="Item">RV (cycloidal) reducer unit</td>
-              <td class="model" data-label="Category">Joint reducer</td>
+              <td class="model" data-label="Category"><a href="/catalog/rv-cycloidal-reducer-unit/">Joint reducer</a></td>
               <td class="app" data-label="Specification">RV-style reducer for the base and shoulder joints of medium to heavy payload arms — model-specific</td>
               <td class="app" data-label="Condition / supply">New and refurbished — confirmed per order</td>
-              <td class="price" data-label="Price"><span>Price on request</span></td>
+              <td class="price" data-label="Price"><a class="row-link" href="/catalog/rv-cycloidal-reducer-unit/">Price on request <span aria-hidden="true">→</span></a></td>
             </tr>
             <tr>
-              <td class="pic"><img src="img/robots/encoder-battery.webp" alt="Representative studio photo: encoder backup battery pack with connector cable" width="480" height="360" loading="lazy" decoding="async"></td>
+              <td class="pic"><a href="/catalog/encoder-backup-battery-pack/"><img src="img/robots/encoder-battery.webp" alt="Representative studio photo: encoder backup battery pack with connector cable" width="480" height="360" loading="lazy" decoding="async"></a></td>
               <td class="brand" data-label="Item">Encoder backup battery pack</td>
-              <td class="model" data-label="Category">Controller battery</td>
+              <td class="model" data-label="Category"><a href="/catalog/encoder-backup-battery-pack/">Controller battery</a></td>
               <td class="app" data-label="Specification">Backup battery for absolute-encoder memory in robot controllers — connector and voltage confirmed by controller family</td>
               <td class="app" data-label="Condition / supply">New</td>
-              <td class="price" data-label="Price"><span>Price on request</span></td>
+              <td class="price" data-label="Price"><a class="row-link" href="/catalog/encoder-backup-battery-pack/">Price on request <span aria-hidden="true">→</span></a></td>
             </tr>
             <tr>
-              <td class="pic"><img src="img/robots/joint-grease.webp" alt="Representative studio photo: robot joint grease cartridge, jar and application brush" width="480" height="360" loading="lazy" decoding="async"></td>
+              <td class="pic"><a href="/catalog/robot-joint-grease/"><img src="img/robots/joint-grease.webp" alt="Representative studio photo: robot joint grease cartridge, jar and application brush" width="480" height="360" loading="lazy" decoding="async"></a></td>
               <td class="brand" data-label="Item">Robot joint grease</td>
-              <td class="model" data-label="Category">Lubricant</td>
+              <td class="model" data-label="Category"><a href="/catalog/robot-joint-grease/">Lubricant</a></td>
               <td class="app" data-label="Specification">Grease for strain-wave and RV joints — cartridge or can; grade matched to the reducer specification</td>
               <td class="app" data-label="Condition / supply">New</td>
-              <td class="price" data-label="Price"><span>Price on request</span></td>
+              <td class="price" data-label="Price"><a class="row-link" href="/catalog/robot-joint-grease/">Price on request <span aria-hidden="true">→</span></a></td>
             </tr>
             <tr>
-              <td class="pic"><img src="img/robots/lidar-3d.webp" alt="Representative studio photo: compact 3D LiDAR sensor" width="480" height="360" loading="lazy" decoding="async"></td>
+              <td class="pic"><a href="/catalog/3d-lidar-sensor/"><img src="img/robots/lidar-3d.webp" alt="Representative studio photo: compact 3D LiDAR sensor" width="480" height="360" loading="lazy" decoding="async"></a></td>
               <td class="brand" data-label="Item">3D LiDAR sensor</td>
-              <td class="model" data-label="Category">AGV / AMR sensor</td>
+              <td class="model" data-label="Category"><a href="/catalog/3d-lidar-sensor/">AGV / AMR sensor</a></td>
               <td class="app" data-label="Specification">3D LiDAR for navigation, mapping and obstacle detection on AGVs and AMRs — model and range on request</td>
               <td class="app" data-label="Condition / supply">Used, refurbished and new</td>
-              <td class="price" data-label="Price"><span>Price on request</span></td>
+              <td class="price" data-label="Price"><a class="row-link" href="/catalog/3d-lidar-sensor/">Price on request <span aria-hidden="true">→</span></a></td>
             </tr>
             <tr>
-              <td class="pic"><img src="img/robots/agv-battery.webp" alt="Representative studio photo: AGV / AMR lithium battery pack" width="480" height="360" loading="lazy" decoding="async"></td>
+              <td class="pic"><a href="/catalog/agv-amr-battery-pack/"><img src="img/robots/agv-battery.webp" alt="Representative studio photo: AGV / AMR lithium battery pack" width="480" height="360" loading="lazy" decoding="async"></a></td>
               <td class="brand" data-label="Item">AGV / AMR battery pack</td>
-              <td class="model" data-label="Category">Traction battery</td>
+              <td class="model" data-label="Category"><a href="/catalog/agv-amr-battery-pack/">Traction battery</a></td>
               <td class="app" data-label="Specification">Lithium (LiFePO4) or lead-acid battery pack for AGV and AMR platforms — voltage and capacity confirmed on request</td>
               <td class="app" data-label="Condition / supply">New and refurbished</td>
-              <td class="price" data-label="Price"><span>Price on request</span></td>
+              <td class="price" data-label="Price"><a class="row-link" href="/catalog/agv-amr-battery-pack/">Price on request <span aria-hidden="true">→</span></a></td>
             </tr>
             <tr>
-              <td class="pic"><img src="img/robots/dynamixel-gear-set.webp" alt="Representative studio photo: actuator gear and bearing set" width="480" height="360" loading="lazy" decoding="async"></td>
+              <td class="pic"><a href="/catalog/dynamixel-x430-210-gear-bearing-set/"><img src="img/robots/dynamixel-gear-set.webp" alt="Representative studio photo: actuator gear and bearing set" width="480" height="360" loading="lazy" decoding="async"></a></td>
               <td class="brand" data-label="Item">DYNAMIXEL X430-210 gear &amp; bearing set</td>
-              <td class="model" data-label="Category">Actuator spare set</td>
+              <td class="model" data-label="Category"><a href="/catalog/dynamixel-x430-210-gear-bearing-set/">Actuator spare set</a></td>
               <td class="app" data-label="Specification">Gear and bearing replacement set for XM430-W210 series actuators</td>
               <td class="app" data-label="Condition / supply">New spare set — inspected</td>
-              <td class="price" data-label="Price"><span>Price on request</span></td>
+              <td class="price" data-label="Price"><a class="row-link" href="/catalog/dynamixel-x430-210-gear-bearing-set/">Price on request <span aria-hidden="true">→</span></a></td>
             </tr>
             <tr>
-              <td class="pic"><img src="img/robots/dynamixel-kit.webp" alt="Representative studio photo: actuator maintenance kit — gears, horn, cable, bracket and interface board" width="480" height="360" loading="lazy" decoding="async"></td>
+              <td class="pic"><a href="/catalog/dynamixel-maintenance-kit-bundle/"><img src="img/robots/dynamixel-kit.webp" alt="Representative studio photo: actuator maintenance kit — gears, horn, cable, bracket and interface board" width="480" height="360" loading="lazy" decoding="async"></a></td>
               <td class="brand" data-label="Item">DYNAMIXEL maintenance kit (bundle)</td>
-              <td class="model" data-label="Category">Maintenance kit</td>
+              <td class="model" data-label="Category"><a href="/catalog/dynamixel-maintenance-kit-bundle/">Maintenance kit</a></td>
               <td class="app" data-label="Specification">Gear set, horn, cable, bracket and U2D2 interface in one set — contents matched to the actuator model</td>
               <td class="app" data-label="Condition / supply">Kit — contents confirmed on request</td>
-              <td class="price" data-label="Price"><span>Price on request</span></td>
+              <td class="price" data-label="Price"><a class="row-link" href="/catalog/dynamixel-maintenance-kit-bundle/">Price on request <span aria-hidden="true">→</span></a></td>
             </tr>
           </tbody>
         </table>
