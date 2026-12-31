@@ -269,9 +269,6 @@
   table.cat th.pic-h { width: 92px; }
   table.cat td.pic { width: 92px; padding-right: 4px; }
   table.cat td.pic img { display: block; width: 72px; height: 54px; object-fit: cover; border: 1px solid var(--line); border-radius: 3px; background: #fff; }
-  .band-figure { display: flex; align-items: center; gap: 18px; margin: 14px 0 0; border: 1px solid var(--line); border-radius: 4px; background: var(--paper); padding: 12px 16px; }
-  .band-figure img { display: block; width: 152px; height: 114px; object-fit: cover; border-radius: 3px; border: 1px solid var(--line); flex: none; }
-  .band-figure figcaption { font-size: 13px; line-height: 1.6; color: var(--muted); }
   .legend { margin: 14px 0 0; font-size: 12.5px; color: var(--muted); }
   .legend span { white-space: nowrap; }
   .also { margin: 30px 0 0; font-size: 14px; color: var(--muted); max-width: 60em; }
@@ -366,8 +363,6 @@
     table.cat td.pic { width: auto; }
     table.cat td.pic::before { display: none; }
     table.cat td.pic img { width: 112px; height: 84px; margin-bottom: 10px; }
-    .band-figure { flex-direction: column; align-items: flex-start; gap: 10px; }
-    .band-figure img { width: 148px; height: 111px; }
   }
 </style>
 </head>
@@ -899,18 +894,15 @@
         </table>
       </div>
       <h4 class="sub-title" id="consumables">Maintenance consumables &amp; compatible parts</h4>
-      <figure class="band-figure">
-        <img src="img/robots/harmonic-reducer.webp" alt="Representative studio photo: strain-wave (harmonic) reducer unit" width="480" height="360" loading="lazy" decoding="async">
-        <figcaption>Representative studio photo — strain-wave (harmonic) reducer unit, one of the joint-reducer consumables listed below. Close-up photos of individual consumable items are provided with the quotation.</figcaption>
-      </figure>
       <div class="table-wrap">
         <table class="cat">
           <caption>Maintenance consumables and compatible parts</caption>
           <thead>
-            <tr><th scope="col">Item</th><th scope="col">Category</th><th scope="col">Specification</th><th scope="col">Condition / supply</th><th scope="col">Price</th></tr>
+            <tr><th scope="col" class="pic-h"><span class="vh">Photo</span></th><th scope="col">Item</th><th scope="col">Category</th><th scope="col">Specification</th><th scope="col">Condition / supply</th><th scope="col">Price</th></tr>
           </thead>
           <tbody>
             <tr>
+              <td class="pic"><img src="img/robots/harmonic-reducer.webp" alt="Representative studio photo: strain-wave (harmonic) reducer unit" width="480" height="360" loading="lazy" decoding="async"></td>
               <td class="brand" data-label="Item">Strain-wave (harmonic) reducer unit</td>
               <td class="model" data-label="Category">Joint reducer</td>
               <td class="app" data-label="Specification">Joint reducer for six-axis arms — frame size, ratio and mounting matched to the robot model and axis</td>
@@ -918,6 +910,7 @@
               <td class="price" data-label="Price"><span>Price on request</span></td>
             </tr>
             <tr>
+              <td class="pic"><img src="img/robots/rv-reducer.webp" alt="Representative studio photo: RV cycloidal reducer unit" width="480" height="360" loading="lazy" decoding="async"></td>
               <td class="brand" data-label="Item">RV (cycloidal) reducer unit</td>
               <td class="model" data-label="Category">Joint reducer</td>
               <td class="app" data-label="Specification">RV-style reducer for the base and shoulder joints of medium to heavy payload arms — model-specific</td>
@@ -925,6 +918,7 @@
               <td class="price" data-label="Price"><span>Price on request</span></td>
             </tr>
             <tr>
+              <td class="pic"><img src="img/robots/encoder-battery.webp" alt="Representative studio photo: encoder backup battery pack with connector cable" width="480" height="360" loading="lazy" decoding="async"></td>
               <td class="brand" data-label="Item">Encoder backup battery pack</td>
               <td class="model" data-label="Category">Controller battery</td>
               <td class="app" data-label="Specification">Backup battery for absolute-encoder memory in robot controllers — connector and voltage confirmed by controller family</td>
@@ -932,6 +926,7 @@
               <td class="price" data-label="Price"><span>Price on request</span></td>
             </tr>
             <tr>
+              <td class="pic"><img src="img/robots/joint-grease.webp" alt="Representative studio photo: robot joint grease cartridge, jar and application brush" width="480" height="360" loading="lazy" decoding="async"></td>
               <td class="brand" data-label="Item">Robot joint grease</td>
               <td class="model" data-label="Category">Lubricant</td>
               <td class="app" data-label="Specification">Grease for strain-wave and RV joints — cartridge or can; grade matched to the reducer specification</td>
@@ -939,6 +934,7 @@
               <td class="price" data-label="Price"><span>Price on request</span></td>
             </tr>
             <tr>
+              <td class="pic"><img src="img/robots/lidar-3d.webp" alt="Representative studio photo: compact 3D LiDAR sensor" width="480" height="360" loading="lazy" decoding="async"></td>
               <td class="brand" data-label="Item">3D LiDAR sensor</td>
               <td class="model" data-label="Category">AGV / AMR sensor</td>
               <td class="app" data-label="Specification">3D LiDAR for navigation, mapping and obstacle detection on AGVs and AMRs — model and range on request</td>
@@ -946,6 +942,7 @@
               <td class="price" data-label="Price"><span>Price on request</span></td>
             </tr>
             <tr>
+              <td class="pic"><img src="img/robots/agv-battery.webp" alt="Representative studio photo: AGV / AMR lithium battery pack" width="480" height="360" loading="lazy" decoding="async"></td>
               <td class="brand" data-label="Item">AGV / AMR battery pack</td>
               <td class="model" data-label="Category">Traction battery</td>
               <td class="app" data-label="Specification">Lithium (LiFePO4) or lead-acid battery pack for AGV and AMR platforms — voltage and capacity confirmed on request</td>
@@ -953,6 +950,7 @@
               <td class="price" data-label="Price"><span>Price on request</span></td>
             </tr>
             <tr>
+              <td class="pic"><img src="img/robots/dynamixel-gear-set.webp" alt="Representative studio photo: actuator gear and bearing set" width="480" height="360" loading="lazy" decoding="async"></td>
               <td class="brand" data-label="Item">DYNAMIXEL X430-210 gear &amp; bearing set</td>
               <td class="model" data-label="Category">Actuator spare set</td>
               <td class="app" data-label="Specification">Gear and bearing replacement set for XM430-W210 series actuators</td>
@@ -960,6 +958,7 @@
               <td class="price" data-label="Price"><span>Price on request</span></td>
             </tr>
             <tr>
+              <td class="pic"><img src="img/robots/dynamixel-kit.webp" alt="Representative studio photo: actuator maintenance kit — gears, horn, cable, bracket and interface board" width="480" height="360" loading="lazy" decoding="async"></td>
               <td class="brand" data-label="Item">DYNAMIXEL maintenance kit (bundle)</td>
               <td class="model" data-label="Category">Maintenance kit</td>
               <td class="app" data-label="Specification">Gear set, horn, cable, bracket and U2D2 interface in one set — contents matched to the actuator model</td>
