@@ -1,0 +1,76 @@
+# ROBOSVEX
+
+> ROBOSVEX is the pre-owned industrial robotics division of SAEBO ENERGY Co., Ltd. (Daejeon, South Korea). It supplies pre-owned, unused and refurbished industrial robots, cobots, wafer-handling robots, spare parts and DYNAMIXEL maintenance items to B2B buyers worldwide. Every price is on request.
+
+Key facts
+- Company: ROBOSVEX · SAEBO ENERGY Co., Ltd.
+- Location: Daejeon, South Korea
+- Contact: Daehyun Kim — a01041425098@gmail.com
+- Languages: English, Korean
+- Pricing: Price on request only; no prices are published on the website.
+- Condition: as-is unless stated; nameplate year and condition are stated in writing at quotation.
+- Independence: ROBOSVEX is an independent supplier, not an authorized distributor of the manufacturers named.
+
+## Categories
+- Industrial Robots: six-axis articulated arms, palletizing and welding robots, and semiconductor wafer-handling robots (payloads 3 kg to 500 kg).
+- Cobots: collaborative robot arms and grippers.
+- Spare Parts & Maintenance: robot controllers, wrist units, arm assemblies, grippers; used and refurbished DYNAMIXEL actuators, gear and bearing sets, horns, cables, brackets and U2D2 interfaces.
+- Global Export Support: export documents, HS classification guidance, nameplate year checks, inspection, protective packing, sea or air freight from South Korea.
+
+## Representative catalog (December 2026 sourcing list — 65 units, 19 brands)
+All items: Price on request.
+
+### Industrial Robots — six-axis articulated
+- FANUC M-10iD/12 — 12 kg — six-axis articulated, with camera — year TBC
+- FANUC M-10iA/7L (R-30iB) — 7 kg, 1,633 mm reach — 2018
+- FANUC R-2000iC/210F — 210 kg — heavy-duty handling and palletizing — year TBC
+- ABB IRB 4600 — 20–60 kg — year TBC
+- KUKA KR 500 R2830 (KR C4) — 500 kg — year TBC
+- YASKAWA MOTOMAN GP8 — 8 kg, 727 mm reach — with controller and pendant — 2020
+
+### Industrial Robots — welding
+- FANUC S-420iW — 160 kg — spot-welding robot — 1998
+- HYUNDAI arc welding robot — 2017
+
+### Industrial Robots — semiconductor & wafer-handling
+- KAWASAKI 3NT520B-A001 — wafer-handling robot with aligner — year TBC
+- YASKAWA XU-RC845M-C01 — wafer-handling robot, edge grip and mapping — year TBC
+- Brooks Magnatran7 Series8 VTR — vacuum wafer-transfer robot — year TBC
+
+### Cobots
+- DOOSAN A0912 — 9 kg — collaborative robot — 2024
+- Universal Robots UR5e + RG2 gripper — 5 kg — 2019
+
+### Spare Parts & Maintenance
+- HYUNDAI WIA SUB04 — wrist unit assembly — spare part
+- Brooks Fusion Controller — robot controller for Razor-series robots — spare part
+- DYNAMIXEL actuators and maintenance kit items — used/refurbished X / MX / AX series actuators, gear and bearing sets, horns, cables, brackets, U2D2 interface
+
+Also in the current sourcing list: FANUC M-410iC/185 (palletizing), FANUC M-710iB (50 kg), ABB IRB 6600 and IRB 2400, KUKA KR180, KAWASAKI FS30L and BX200L, MITSUBISHI MELFA RV-4FL-D, NACHI SH200 and MZ07, DAIHEN MV-50, PANASONIC WG1400 (welding), YASKAWA MH215II (unused), and wafer-handling robots from RORZE, TEL, TAZMO and Genmark.
+
+## Export support
+- HS classification guidance: industrial robots generally HS 8479.50; welding robot systems HS 8515; spare parts HS 8479.90; wafer-handling robots may fall under HS 8486 depending on end use. Confirmed per shipment with the forwarder and the buyer's customs broker.
+- Year of manufacture: nameplate year photographed and recorded for every quotation. For Vietnam, Circular 56/2026 age limits are flagged (20 years for HS 84.79; 10 years for HS 85.15).
+- Documents: commercial invoice, packing list, certificate of origin, bill of lading.
+- Inspection: photos, test-run video on request, third-party inspection welcome before dispatch.
+- Freight: FOB Incheon or Busan, or CIF on request; air for parts and small cobots, sea for full-size robots.
+
+## FAQ
+- How do I get a price? — Email the brand and model, quantity, and destination port to a01041425098@gmail.com. We reply with a written quotation, usually within one business day. Prices are provided on request only and are not published on this website.
+- What condition are the robots in? — Most units are offered as-is. Each quotation states the condition (used, unused or refurbished), and the year of manufacture is taken from the nameplate. Photos and test-run videos are available on request, and third-party inspection before shipment is welcome.
+- Are you an official distributor of the robot manufacturers? — No. ROBOSVEX is an independent B2B supplier of pre-owned, unused and refurbished equipment. Brand and model names are used only to identify the equipment and remain the property of their respective owners.
+- Do you ship to my country? — Yes. Equipment ships from South Korea by sea or air, FOB Incheon or Busan, or CIF on request. We work with buyers in Vietnam, India, Mexico, Indonesia, the Philippines, Brazil, the Gulf states and other markets, and prepare the export documents for each shipment.
+- Which export documents do you provide? — A commercial invoice, packing list, certificate of origin and bill of lading are prepared for every export order. HS classification guidance is provided for reference and confirmed with the forwarder and your customs broker before shipment.
+- Is there an age limit on used robot imports? — Some countries set age limits that depend on the HS code. For Vietnam, Circular 56/2026 applies a 20-year limit to used machinery under HS 84.79 and a 10-year limit to welding equipment under HS 85.15. We flag the nameplate year before quotation; acceptance is decided by the buyer and local customs.
+- Do you supply spare parts and DYNAMIXEL maintenance items? — Yes. We supply robot controllers, wrist units, arm assemblies and grippers, and used or refurbished DYNAMIXEL actuators, gear and bearing sets, horns, cables, brackets and U2D2 interfaces. Availability and price are confirmed on request.
+- How is payment handled? — Payment terms are stated in the proforma invoice for each order. Shipment is arranged once the agreed terms are met.
+
+## Pages
+- https://robosvex.com/ — single-page catalog and contact
+- https://robosvex.com/#industrial-robots
+- https://robosvex.com/#cobots
+- https://robosvex.com/#spare-parts
+- https://robosvex.com/#export
+- https://robosvex.com/#faq
+- https://robosvex.com/#contact
+- https://robosvex.com/sitemap.xml
