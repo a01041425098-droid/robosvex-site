@@ -10,14 +10,15 @@ Key facts
 - Pricing: Price on request only; no prices are published on the website.
 - Condition: as-is unless stated; nameplate year and condition are stated in writing at quotation.
 - Independence: ROBOSVEX is an independent supplier, not an authorized distributor of the manufacturers named.
+- Catalog: 46 entries (launched 31 December 2026 with 16; 30 added the same day) — industrial robots, cobots, wafer-handling robots, spare parts and maintenance consumables.
 
 ## Categories
 - Industrial Robots: six-axis articulated arms, palletizing and welding robots, and semiconductor wafer-handling robots (payloads 3 kg to 500 kg).
 - Cobots: collaborative robot arms and grippers.
-- Spare Parts & Maintenance: robot controllers, wrist units, arm assemblies, grippers; used and refurbished DYNAMIXEL actuators, gear and bearing sets, horns, cables, brackets and U2D2 interfaces.
+- Spare Parts & Maintenance: robot controllers, wrist units, arm assemblies, grippers; joint reducers, encoder backup batteries, joint grease, 3D LiDAR sensors, AGV battery packs; used and refurbished DYNAMIXEL actuators, gear and bearing sets, horns, cables, brackets and U2D2 interfaces.
 - Global Export Support: export documents, HS classification guidance, nameplate year checks, inspection, protective packing, sea or air freight from South Korea.
 
-## Representative catalog (December 2026 sourcing list — 65 units, 19 brands)
+## Catalog (December 2026 sourcing list — 65 units, 19 brands; 46 catalog entries)
 All items: Price on request.
 
 ### Industrial Robots — six-axis articulated
@@ -27,42 +28,83 @@ All items: Price on request.
 - ABB IRB 4600 — 20–60 kg — year TBC
 - KUKA KR 500 R2830 (KR C4) — 500 kg — year TBC
 - YASKAWA MOTOMAN GP8 — 8 kg, 727 mm reach — with controller and pendant — 2020
+- ABB IRB 6700 — 150–300 kg — Heavy-duty six-axis articulated — year TBC
+- FANUC R-2000iB/210F — 210 kg — Heavy-duty six-axis articulated — year TBC
+- FANUC M-16i — 16 kg — Six-axis articulated — year TBC
+- FANUC M-710i — 50 kg — Six-axis articulated — year TBC
+- FANUC M-900iB / M-900iA — — — Large six-axis articulated — new unit — year New
+- KAWASAKI CX210L — 210 kg — Six-axis articulated — year TBC
+- MITSUBISHI RV-4FLC-1D1-S19 — — — Six-axis articulated — year TBC
+- YASKAWA GP180-120 (DX200) — 120 kg — Six-axis articulated — unused — year TBC
+- YASKAWA MH5 (DX100) — 5 kg · 706 mm — Compact six-axis — education / entry model — year TBC
+- NACHI AW10-60 — — — Handling robot — year 2013
+- MITSUBISHI RV-2SQ — 3 kg — Six-axis articulated — year 2010
+- FANUC M-421iA (R-J3iC) — — — Six-axis articulated — year TBC
 
 ### Industrial Robots — welding
 - FANUC S-420iW — 160 kg — spot-welding robot — 1998
 - HYUNDAI arc welding robot — 2017
+- HYUNDAI Spot welding robot — Spot-welding robot — 2020
+- PANASONIC WG3 1400 — Arc-welding robot — TBC
+
+### Industrial Robots — palletizing
+- FANUC Palletizing package — components (robot, controller, gripper) confirmed on request — year TBC
 
 ### Industrial Robots — semiconductor & wafer-handling
 - KAWASAKI 3NT520B-A001 — wafer-handling robot with aligner — year TBC
 - YASKAWA XU-RC845M-C01 — wafer-handling robot, edge grip and mapping — year TBC
 - Brooks Magnatran7 Series8 VTR — vacuum wafer-transfer robot — year TBC
+- KAWASAKI 3NS420B-C003 — ATM wafer-transfer robot — year TBC
+- YASKAWA XU-RC845M-A02 — Wafer-handling robot — vacuum grip — year TBC
+- TAZMO ET502A-WSNE — Wafer-handling robot — year TBC
+- TEL VESTA — Vacuum wafer-handling robot — year TBC
+- RORZE RR717L1521 — Wafer-handling robot with travel axis — year TBC
 
 ### Cobots
 - DOOSAN A0912 — 9 kg — collaborative robot — 2024
 - Universal Robots UR5e + RG2 gripper — 5 kg — 2019
+- DOOSAN cobot arm set — RB-850 / TM-12 / TM-14 / FR-5 + grippers — collaborative robot arms (four models) — year TBC
 
 ### Spare Parts & Maintenance
 - HYUNDAI WIA SUB04 — wrist unit assembly — spare part
 - Brooks Fusion Controller — robot controller for Razor-series robots — spare part
+- Brooks Magnatran7 LeapFrog — arm assembly for the Magnatran7 wafer robot — spare part
 - DYNAMIXEL actuators and maintenance kit items — used/refurbished X / MX / AX series actuators, gear and bearing sets, horns, cables, brackets, U2D2 interface
 
-Also in the current sourcing list: FANUC M-410iC/185 (palletizing), FANUC M-710iB (50 kg), ABB IRB 6600 and IRB 2400, KUKA KR180, KAWASAKI FS30L and BX200L, MITSUBISHI MELFA RV-4FL-D, NACHI SH200 and MZ07, DAIHEN MV-50, PANASONIC WG1400 (welding), YASKAWA MH215II (unused), and wafer-handling robots from RORZE, TEL, TAZMO and Genmark.
+### Maintenance consumables & compatible parts
+- Strain-wave (harmonic) reducer unit — Joint reducer — Joint reducer for six-axis arms — frame size, ratio and mounting matched to the robot model and axis — New and refurbished — confirmed per order
+- RV (cycloidal) reducer unit — Joint reducer — RV-style reducer for the base and shoulder joints of medium to heavy payload arms — model-specific — New and refurbished — confirmed per order
+- Encoder backup battery pack — Controller battery — Backup battery for absolute-encoder memory in robot controllers — connector and voltage confirmed by controller family — New
+- Robot joint grease — Lubricant — Grease for strain-wave and RV joints — cartridge or can; grade matched to the reducer specification — New
+- 3D LiDAR sensor — AGV / AMR sensor — 3D LiDAR for navigation, mapping and obstacle detection on AGVs and AMRs — model and range on request — Used, refurbished and new
+- AGV / AMR battery pack — Traction battery — Lithium (LiFePO4) or lead-acid battery pack for AGV and AMR platforms — voltage and capacity confirmed on request — New and refurbished
+- DYNAMIXEL X430-210 gear & bearing set — Actuator spare set — Gear and bearing replacement set for XM430-W210 series actuators — New spare set — inspected
+- DYNAMIXEL maintenance kit (bundle) — Maintenance kit — Gear set, horn, cable, bracket and U2D2 interface in one set — contents matched to the actuator model — Kit — contents confirmed on request
+
+Also in the current sourcing list: FANUC M-410iC/185 (palletizing), FANUC M-710iB (50 kg), ABB IRB 6600 and IRB 2400, KUKA KR180, KAWASAKI RA020N and FS30L and BX200L, MITSUBISHI MELFA RV-4FL-D, NACHI SH200 and MZ07, DAIHEN MV-50, PANASONIC WG1400 (welding, 2 units), YASKAWA ECR200 (200 kg, unused) and MH215II (215 kg, unused), a YASKAWA MOTOMAN six-axis arm (arm only, no controller), a SEIKO EPSON SCARA robot, and further wafer-handling robots — Brooks Reliance 4-Axis ATR8 SCARA, Brooks Acutran ATR7 ATM, Brooks Magnatran8 QuadraFly VTM, Brooks Razor (Series 9 ATR) 300 mm, Brooks Reliance ATM for NOVELLUS, RORZE RR732L2722, RORZE RR410L3802 and the Genmark GB Robot.
 
 ## Export support
-- HS classification guidance: industrial robots generally HS 8479.50; welding robot systems HS 8515; spare parts HS 8479.90; wafer-handling robots may fall under HS 8486 depending on end use. Confirmed per shipment with the forwarder and the buyer's customs broker.
-- Year of manufacture: nameplate year photographed and recorded for every quotation. For Vietnam, Circular 56/2026 age limits are flagged (20 years for HS 84.79; 10 years for HS 85.15).
-- Documents: commercial invoice, packing list, certificate of origin, bill of lading.
+- HS classification guidance: industrial robots generally HS 8479.50; welding robot systems HS 85.15; spare parts HS 8479.90; wafer-handling robots may fall under HS 8486 depending on end use. Confirmed per shipment with the forwarder and the buyer's customs broker.
+- Year of manufacture: nameplate year photographed and recorded for every quotation. For Vietnam, Circular 56/2026/TT-BKHCN age limits are flagged (20 years for HS 84.79 under Annex I, line 1.12; 10 years for HS 85.15).
+- Documents: commercial invoice, packing list, certificate of origin, bill of lading or air waybill.
 - Inspection: photos, test-run video on request, third-party inspection welcome before dispatch.
 - Freight: FOB Incheon or Busan, or CIF on request; air for parts and small cobots, sea for full-size robots.
 
+## Guides
+- Used industrial robot export checklist from South Korea — model and nameplate year, HS 8479.50 / 85.15 / 8479.90 / 8486, Vietnam Circular 56/2026 age limits, India FTP 2023 Para 2.31, Mexico IMMEX, Brazil Portaria Secex 249/2023, export documents, inspection, packing, FAQ: https://robosvex.com/guides/used-industrial-robot-export-checklist/
+- All guides: https://robosvex.com/guides/
+
 ## FAQ
-- How do I get a price? — Email the brand and model, quantity, and destination port to a01041425098@gmail.com. We reply with a written quotation, usually within one business day. Prices are provided on request only and are not published on this website.
+- Which HS code applies to used industrial robots from South Korea? — Most multi-purpose six-axis industrial robots are classified under HS 8479.50 (subheading 8479.50.00 in Vietnam, 8479.50-9000 on the Korean export side). Complete welding robot systems fall under HS 85.15, separate parts under HS 8479.90, and wafer-handling robots may fall under HS 8486 depending on end use. The final code is confirmed with the forwarder and your customs broker for each shipment.
+- How old can a used robot be to enter Vietnam? — Circular 56/2026/TT-BKHCN, effective 5 September 2026, sets a default limit of 10 years in Article 6, counted as import year minus year of manufacture. Annex I, line 1.12 allows up to 20 years for HS 84.79, which covers multi-purpose industrial robots under HS 8479.50 — for a 2026 import, a unit manufactured in 2006 or later. Welding robots under HS 85.15 are not in Annex I and stay on the 10-year rule, so 2016 or later for a 2026 import. Confirm the reading of the annex with a licensed Vietnamese customs broker.
+- What are the age and import rules for India and Mexico? — India: FTP 2023 Para 2.31 Row I(d) allows other used capital goods free, with no age or residual-life condition; a Chartered Engineer appraisal report may be requested under CBIC Circular 07/2020-Customs. Mexico: HS 8479.50.01 carries 5% MFN duty, 0% for IMMEX or PROSEC registered manufacturers; used machinery needs a perito valuador appraisal, a SEMARNAT non-contamination certificate and a NOM verification check. Confirm the details with your broker.
+- Which documents does ROBOSVEX prepare for an export order? — For every order we prepare the commercial invoice, packing list, certificate of origin and bill of lading or air waybill, and provide the nameplate photo and year statement, a test-run video on request and third-party inspection before dispatch. Documents your customs broker asks for, such as a manufacturer's confirmation letter or inspection certificate for Vietnam, are arranged on request.
+- How do I get a quotation and what does it state? — Email the brand and model, quantity, destination port and the maximum machine age you can import to a01041425098@gmail.com. The written quotation states the condition (used, unused or refurbished), the nameplate year, the configuration (controller, pendant, end effector), packing and the shipping terms (FOB Incheon or Busan, or CIF on request). Prices are provided on request only and are not published on this website.
+- How do I get a price on the main catalog page? — Email the brand and model, quantity, and destination port to a01041425098@gmail.com. We reply with a written quotation, usually within one business day. Prices are provided on request only and are not published on this website.
 - What condition are the robots in? — Most units are offered as-is. Each quotation states the condition (used, unused or refurbished), and the year of manufacture is taken from the nameplate. Photos and test-run videos are available on request, and third-party inspection before shipment is welcome.
 - Are you an official distributor of the robot manufacturers? — No. ROBOSVEX is an independent B2B supplier of pre-owned, unused and refurbished equipment. Brand and model names are used only to identify the equipment and remain the property of their respective owners.
 - Do you ship to my country? — Yes. Equipment ships from South Korea by sea or air, FOB Incheon or Busan, or CIF on request. We work with buyers in Vietnam, India, Mexico, Indonesia, the Philippines, Brazil, the Gulf states and other markets, and prepare the export documents for each shipment.
-- Which export documents do you provide? — A commercial invoice, packing list, certificate of origin and bill of lading are prepared for every export order. HS classification guidance is provided for reference and confirmed with the forwarder and your customs broker before shipment.
-- Is there an age limit on used robot imports? — Some countries set age limits that depend on the HS code. For Vietnam, Circular 56/2026 applies a 20-year limit to used machinery under HS 84.79 and a 10-year limit to welding equipment under HS 85.15. We flag the nameplate year before quotation; acceptance is decided by the buyer and local customs.
-- Do you supply spare parts and DYNAMIXEL maintenance items? — Yes. We supply robot controllers, wrist units, arm assemblies and grippers, and used or refurbished DYNAMIXEL actuators, gear and bearing sets, horns, cables, brackets and U2D2 interfaces. Availability and price are confirmed on request.
+- Do you supply spare parts and DYNAMIXEL maintenance items? — Yes. We supply robot controllers, wrist units, arm assemblies and grippers; joint reducers, encoder backup batteries, joint grease, 3D LiDAR sensors and AGV battery packs; and used or refurbished DYNAMIXEL actuators, gear and bearing sets, horns, cables, brackets and U2D2 interfaces. Availability and price are confirmed on request.
 - How is payment handled? — Payment terms are stated in the proforma invoice for each order. Shipment is arranged once the agreed terms are met.
 
 ## Pages
@@ -73,4 +115,8 @@ Also in the current sourcing list: FANUC M-410iC/185 (palletizing), FANUC M-710i
 - https://robosvex.com/#export
 - https://robosvex.com/#faq
 - https://robosvex.com/#contact
+- https://robosvex.com/guides/ — guide index
+- https://robosvex.com/guides/used-industrial-robot-export-checklist/ — used industrial robot export checklist (EN)
 - https://robosvex.com/sitemap.xml
+
+_Last updated: 2026-12-31_
