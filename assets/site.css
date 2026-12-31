@@ -328,3 +328,16 @@
     .cta-box { padding: 20px 18px 18px; }
     .detail > h2 { margin-top: 42px; }
   }
+
+  /* Buyback strip (2026-12-31) — static, no animation */
+  .buyback-strip { display: block; background: var(--soft); border-bottom: 1px solid var(--line); text-decoration: none; color: var(--ink-soft); }
+  .buyback-strip:hover, .buyback-strip:focus-visible { background: #fbfbf9; border-bottom-color: var(--ink); outline: none; }
+  .bb-in { display: flex; align-items: center; gap: 12px; min-width: 0; padding-top: 9px; padding-bottom: 9px; }
+  .bb-k { flex: 0 0 auto; font-size: 11px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: var(--accent); white-space: nowrap; }
+  .bb-t { flex: 1 1 auto; min-width: 0; font-size: 13.5px; letter-spacing: 0.01em; line-height: 1.45; }
+  .buyback-strip:hover .bb-t { text-decoration: underline; text-underline-offset: 3px; }
+  .bb-a { flex: 0 0 auto; color: var(--accent); font-weight: 600; }
+  @media (max-width: 720px) {
+    .bb-in { gap: 8px; padding-top: 8px; padding-bottom: 8px; }
+    .bb-t { font-size: 12.5px; }
+  }
