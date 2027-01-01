@@ -6,22 +6,22 @@ Key facts
 - Company: ROBOSVEX · SAEBO ENERGY Co., Ltd.
 - Location: Daejeon, South Korea
 - Contact: Daehyun Kim — a01041425098@gmail.com
-- Languages: English, Korean
+- Languages: English, Korean; guides in English and Vietnamese (Tiếng Việt)
 - Pricing: Price on request only; no prices are published on the website.
 - Condition: as-is unless stated; nameplate year and condition are stated in writing at quotation.
 - Independence: ROBOSVEX is an independent supplier, not an authorized distributor of the manufacturers named.
 - Photos: the hero, category, catalog and guide images are representative studio photographs (unbranded, white background); actual nameplate, condition and unit photos are provided upon quotation.
-- Catalog: 46 entries (launched 31 December 2026 with 16; 30 added the same day) — industrial robots, cobots, wafer-handling robots, spare parts and maintenance consumables.
-- Pages: 4 category pages (/robots/, /cobots/, /spare-parts/, /consumables/) and 46 individual product pages under /catalog/{slug}/, each with specifications, a representative photo, a one-click quotation email link and FAQ.
+- Catalog: 76 entries (launched 31 December 2026 with 16; 30 added the same day; 30 more added on 1 January 2027) — industrial robots, cobots, wafer-handling robots, spare parts and maintenance consumables / compatible parts.
+- Pages: 4 category pages (/robots/, /cobots/, /spare-parts/, /consumables/) and 76 individual product pages under /catalog/{slug}/, each with specifications, a representative photo, a one-click quotation email link and FAQ. Guides in English and Vietnamese under /guides/.
 
 ## Categories
-- Industrial Robots — https://robosvex.com/robots/ — six-axis articulated arms, welding robots, a palletizing package and semiconductor wafer-handling robots (payloads 3 kg to 500 kg; 31 entries).
+- Industrial Robots — https://robosvex.com/robots/ — six-axis articulated arms, welding robots, palletizing robots and semiconductor wafer-handling robots (payloads 3 kg to 500 kg; 56 entries).
 - Cobots — https://robosvex.com/cobots/ — collaborative robot arms and grippers (3 entries).
 - Spare Parts — https://robosvex.com/spare-parts/ — robot wrist unit, controller, arm assembly and DYNAMIXEL actuators and maintenance items (4 entries).
-- Maintenance Consumables — https://robosvex.com/consumables/ — joint reducers, encoder backup battery pack, joint grease, 3D LiDAR sensor, AGV / AMR battery pack and DYNAMIXEL maintenance sets (8 entries).
+- Maintenance Consumables — https://robosvex.com/consumables/ — joint reducers, encoder backup battery pack, joint grease, 3D LiDAR sensor, AGV / AMR battery pack, DYNAMIXEL maintenance sets, AC servo motor, teach pendant, robot gripper and cable & dress-pack harness (13 entries).
 - Global Export Support — export documents, HS classification guidance, nameplate year checks, inspection, protective packing, sea or air freight from South Korea.
 
-## Catalog (December 2026 sourcing list — 65 units, 19 brands; 46 catalog entries)
+## Catalog (December 2026 sourcing list — 65 units, 19 brands; 76 catalog entries)
 All items: Price on request. Each entry links to its own page.
 
 ### Industrial Robots — six-axis articulated
@@ -84,7 +84,47 @@ All items: Price on request. Each entry links to its own page.
 - DYNAMIXEL X430-210 gear & bearing set — Actuator spare set — Gear and bearing replacement set for XM430-W210 series actuators — New spare set — inspected — https://robosvex.com/catalog/dynamixel-x430-210-gear-bearing-set/
 - DYNAMIXEL maintenance kit (bundle) — Maintenance kit — Gear set, horn, cable, bracket and U2D2 interface in one set — contents matched to the actuator model — Kit — contents confirmed on request — https://robosvex.com/catalog/dynamixel-maintenance-kit-bundle/
 
-Also in the current sourcing list: FANUC M-410iC/185 (palletizing), FANUC M-710iB (50 kg), ABB IRB 6600 and IRB 2400, KUKA KR180, KAWASAKI RA020N and FS30L and BX200L, MITSUBISHI MELFA RV-4FL-D, NACHI SH200 and MZ07, DAIHEN MV-50, PANASONIC WG1400 (welding, 2 units), YASKAWA ECR200 (200 kg, unused) and MH215II (215 kg, unused), a YASKAWA MOTOMAN six-axis arm (arm only, no controller), a SEIKO EPSON SCARA robot, and further wafer-handling robots — Brooks Reliance 4-Axis ATR8 SCARA, Brooks Acutran ATR7 ATM, Brooks Magnatran8 QuadraFly VTM, Brooks Razor (Series 9 ATR) 300 mm, Brooks Reliance ATM for NOVELLUS, RORZE RR732L2722, RORZE RR410L3802 and the Genmark GB Robot.
+### Industrial Robots — six-axis articulated
+- FANUC M-710iB — 50 kg — Six-axis articulated — year TBC — https://robosvex.com/catalog/fanuc-m-710ib/
+- ABB IRB 6600 — 125–225 kg — Six-axis articulated — year TBC — https://robosvex.com/catalog/abb-irb-6600/
+- ABB IRB 2400 — 16 kg — Six-axis articulated — year TBC — https://robosvex.com/catalog/abb-irb-2400/
+- KUKA KR180 — 180 kg — Six-axis articulated — year TBC — https://robosvex.com/catalog/kuka-kr180/
+- KAWASAKI RA020N — 20 kg — Six-axis articulated — year TBC — https://robosvex.com/catalog/kawasaki-ra020n/
+- KAWASAKI FS30L — 30 kg — Six-axis articulated, long arm — year 2007 — https://robosvex.com/catalog/kawasaki-fs30l/
+- KAWASAKI BX200L — 200 kg — Six-axis articulated — year 2011 — https://robosvex.com/catalog/kawasaki-bx200l/
+- MITSUBISHI MELFA RV-4FL-D — 4 kg — Six-axis articulated — year TBC — https://robosvex.com/catalog/mitsubishi-melfa-rv-4fl-d/
+- NACHI SH200 — 200 kg — Six-axis articulated — year 2002 — https://robosvex.com/catalog/nachi-sh200/
+- NACHI MZ07 — 7 kg — Six-axis articulated — year TBC — https://robosvex.com/catalog/nachi-mz07/
+- DAIHEN MV-50 — 50 kg — Six-axis articulated — year 2004 — https://robosvex.com/catalog/daihen-mv-50/
+- YASKAWA ECR200 (NX100) — 200 kg — Six-axis articulated — unused — year TBC — https://robosvex.com/catalog/yaskawa-ecr200-nx100/
+- YASKAWA MH215II (DX200) — 215 kg — Six-axis articulated — unused — year TBC — https://robosvex.com/catalog/yaskawa-mh215ii-dx200/
+- YASKAWA MOTOMAN arm (arm only) — — — Six-axis articulated arm only — no controller — year TBC — https://robosvex.com/catalog/yaskawa-motoman-arm-only/
+- SEIKO EPSON SCARA robot — — — SCARA robot — model confirmed from the nameplate — year TBC — https://robosvex.com/catalog/seiko-epson-scara-robot/
+
+### Industrial Robots — welding
+- PANASONIC WG1400 (2 units) — — — Welding robot (two units) — year TBC — https://robosvex.com/catalog/panasonic-wg1400/
+
+### Industrial Robots — palletizing
+- FANUC M-410iC/185 — — — Heavy-duty palletizing robot — year TBC — https://robosvex.com/catalog/fanuc-m-410ic-185/
+
+### Industrial Robots — semiconductor & wafer-handling
+- Brooks Reliance 4-Axis ATR8 SCARA — — — Wafer-handling SCARA robot (4-axis) — year TBC — https://robosvex.com/catalog/brooks-reliance-4-axis-atr8-scara/
+- Brooks Acutran ATR7 ATM — — — ATM wafer-transfer robot — year TBC — https://robosvex.com/catalog/brooks-acutran-atr7-atm/
+- Brooks Magnatran8 QuadraFly VTM — — — Vacuum transfer module wafer robot (VTM) — year TBC — https://robosvex.com/catalog/brooks-magnatran8-quadrafly-vtm/
+- Brooks Razor (Series 9 ATR) 300 mm — — — Wafer transfer robot, 300 mm — year TBC — https://robosvex.com/catalog/brooks-razor-series-9-atr-300mm/
+- Brooks Reliance ATM for NOVELLUS — — — ATM wafer-transfer robot — for NOVELLUS — year TBC — https://robosvex.com/catalog/brooks-reliance-atm-novellus/
+- RORZE RR732L2722 — — — Wafer-handling robot — year TBC — https://robosvex.com/catalog/rorze-rr732l2722/
+- RORZE RR410L3802 — — — Wafer-handling robot — year TBC — https://robosvex.com/catalog/rorze-rr410l3802/
+- Genmark GB Robot — — — Wafer-handling robot — year TBC — https://robosvex.com/catalog/genmark-gb-robot/
+
+### Maintenance consumables & compatible parts
+- AC servo motor — Servo motor — AC servo motor for robot axes — flange, encoder type and model matched to the robot and axis — New and refurbished — confirmed per order — https://robosvex.com/catalog/ac-servo-motor/
+- Teach pendant — Teach pendant — Programming pendant for industrial robot controllers — controller family and cable length confirmed on request — Used, refurbished and new — https://robosvex.com/catalog/teach-pendant/
+- Robot gripper (electric / pneumatic) — End-of-arm tooling — Two-finger electric or pneumatic gripper for robot wrists — stroke and payload matched to the task — New and refurbished — https://robosvex.com/catalog/robot-gripper/
+- Robot cable & dress-pack harness — Cable / harness — Power, encoder and dress-pack cable assemblies for robot arms — connector and length matched to the model and axis — New and refurbished — https://robosvex.com/catalog/robot-cable-dress-pack-harness/
+- DYNAMIXEL horn, cable & bracket set — Actuator spare parts — Horn, 3-pin / 6-pin cable, frame bracket and U2D2 interface for X / MX / AX series actuators — model-specific — New spare parts — inspected — https://robosvex.com/catalog/dynamixel-horn-cable-bracket-set/
+
+The catalog above covers the December 2026 sourcing list except a few duplicate or sold units held back. Ask for a model and ROBOSVEX will confirm availability, year and condition.
 
 ## Export support
 - HS classification guidance: industrial robots generally HS 8479.50; welding robot systems HS 85.15; spare parts HS 8479.90; wafer-handling robots may fall under HS 8486 depending on end use. Confirmed per shipment with the forwarder and the buyer's customs broker.
@@ -94,7 +134,8 @@ Also in the current sourcing list: FANUC M-410iC/185 (palletizing), FANUC M-710i
 - Freight: FOB Incheon or Busan, or CIF on request; air for parts and small cobots, sea for full-size robots.
 
 ## Guides
-- Used industrial robot export checklist from South Korea — model and nameplate year, HS 8479.50 / 85.15 / 8479.90 / 8486, Vietnam Circular 56/2026 age limits, India FTP 2023 Para 2.31, Mexico IMMEX, Brazil Portaria Secex 249/2023, export documents, inspection, packing, FAQ: https://robosvex.com/guides/used-industrial-robot-export-checklist/
+- Used industrial robot export checklist from South Korea (EN) — model and nameplate year, HS 8479.50 / 85.15 / 8479.90 / 8486, Vietnam Circular 56/2026 age limits, India FTP 2023 Para 2.31, Mexico IMMEX, Brazil Portaria Secex 249/2023, export documents, inspection, packing, FAQ: https://robosvex.com/guides/used-industrial-robot-export-checklist/
+- Nhập khẩu robot công nghiệp cũ vào Việt Nam (VI) — hồ sơ hải quan, giới hạn năm sản xuất theo Circular 56/2026/TT-BKHCN (HS 84.79 tối đa 20 năm, HS 85.15 tối đa 10 năm), Nghị định 292/2026/NĐ-CP, thuế MFN 0% và VAT 10% từ 1/1/2027, biển tên máy, kiểm tra trước khi giao hàng, vật tư bảo trì, thu mua robot công nghiệp cũ (/sell-to-us/), FAQ: https://robosvex.com/guides/vi-nhap-khau-robot-cong-nghiep-cu/
 - All guides: https://robosvex.com/guides/
 
 ## FAQ
@@ -110,14 +151,21 @@ Also in the current sourcing list: FANUC M-410iC/185 (palletizing), FANUC M-710i
 - Do you supply spare parts and DYNAMIXEL maintenance items? — Yes. We supply robot controllers, wrist units, arm assemblies and grippers; joint reducers, encoder backup batteries, joint grease, 3D LiDAR sensors and AGV battery packs; and used or refurbished DYNAMIXEL actuators, gear and bearing sets, horns, cables, brackets and U2D2 interfaces. Availability and price are confirmed on request.
 - How is payment handled? — Payment terms are stated in the proforma invoice for each order. Shipment is arranged once the agreed terms are met.
 
+### FAQ — Hướng dẫn tiếng Việt (VI)
+- Robot công nghiệp cũ nhập khẩu vào Việt Nam có cần giấy phép nhập khẩu không? — Có. Máy móc, thiết bị đã qua sử dụng thuộc Chương 84 và Chương 85 được quản lý theo Circular 56/2026/TT-BKHCN (hiệu lực từ ngày 5 tháng 9 năm 2026), và khung giấy phép theo Nghị định 292/2026/NĐ-CP (hiệu lực từ ngày 5 tháng 9 năm 2026, thay Nghị định 69/2018/NĐ-CP). Hồ sơ đề nghị cấp giấy phép nhập khẩu được nộp theo quy định của Nghị định 292/2026/NĐ-CP. Hãy xác nhận quy trình và biểu mẫu hiện hành với đại lý hải quan được cấp phép trước khi làm thủ tục.
+- Robot sản xuất năm nào được nhập khẩu vào Việt Nam trong năm 2027? — Tuổi máy được tính bằng năm nhập khẩu trừ năm sản xuất ghi trên biển tên, không chia theo tháng. Theo Circular 56/2026/TT-BKHCN, mức mặc định tại Điều 6 là 10 năm; Phụ lục I, dòng 1.12 cho phép tới 20 năm đối với HS 84.79, bao gồm robot công nghiệp đa dụng phân loại HS 8479.50. Vì vậy, với lô nhập khẩu năm 2027, robot HS 8479.50 cần sản xuất từ năm 2007 trở đi, còn robot hàn thuộc HS 85.15 (không có trong Phụ lục I) áp dụng mức 10 năm — từ năm 2017 trở đi. Hãy xác nhận cách hiểu Phụ lục I với đại lý hải quan Việt Nam.
+- Thuế nhập khẩu và VAT đối với robot công nghiệp cũ là bao nhiêu? — HS 8479.50.00 có thuế nhập khẩu MFN 0%, và các mức thuế FTA (VKFTA, AKFTA, ATIGA, ACFTA, CPTPP, EVFTA) cũng là 0%, nên giấy chứng nhận xuất xứ (C/O) không mang lại ưu đãi thuế. VAT là 10% từ ngày 1 tháng 1 năm 2027, sau khi mức giảm 8% theo Nghị định 174/2025 hết hiệu lực. Linh kiện rời phân loại HS 8479.90.90 có thuế MFN 0%. Biểu thuế có thể thay đổi — hãy xác nhận lại tại thời điểm nhập khẩu.
+- Hồ sơ kiểm tra chất lượng và tiêu chuẩn kỹ thuật gồm những gì? — Nhóm hàng 8479 không thuộc danh mục hàng hóa phải kiểm tra chất lượng theo Circular 36/2026/TT-BKHCN, nên robot HS 8479 không phải kiểm tra chất lượng thông thường. Về tiêu chuẩn kỹ thuật, máy phải phù hợp QCVN, hoặc TCVN, tiêu chuẩn quốc gia G7 hay Hàn Quốc khi không có QCVN. Hồ sơ dùng thư xác nhận của nhà sản xuất (hợp pháp hóa lãnh sự đối với nguồn gốc G7 và Hàn Quốc) hoặc giấy chứng nhận kiểm tra của tổ chức được chỉ định; nếu chưa có giấy chứng nhận tại thời điểm hàng đến, có thể bổ sung trong vòng 30 ngày.
+- ROBOSVEX kiểm tra và cung cấp những gì trước khi giao hàng? — Trước khi giao, ROBOSVEX cung cấp ảnh biển tên và ảnh các mặt của máy, video chạy thử theo yêu cầu và hoan nghênh kiểm tra độc lập (bên thứ ba) trước khi xuất hàng. Danh mục kiểm tra gồm: chuyển động từng trục, nhật ký cảnh báo của bộ điều khiển, tình trạng và tuổi pin dự phòng encoder, tiếng ồn và độ rơ của hộp giảm tốc, tình trạng dây cáp và dress-pack, bộ gắp, bộ điều khiển và teach pendant, biển tên rõ ràng. Tình trạng (đã qua sử dụng, chưa sử dụng hoặc tân trang) được ghi rõ trong báo giá.
+
 ## Pages
 - https://robosvex.com/ — main catalog and contact
 - Category pages
-  - https://robosvex.com/robots/ — Industrial Robots (31)
+  - https://robosvex.com/robots/ — Industrial Robots (56)
   - https://robosvex.com/cobots/ — Cobots (3)
   - https://robosvex.com/spare-parts/ — Spare Parts (4)
-  - https://robosvex.com/consumables/ — Maintenance Consumables (8)
-- Product pages (46)
+  - https://robosvex.com/consumables/ — Maintenance Consumables (13)
+- Product pages (76)
   - FANUC M-10iD/12 — https://robosvex.com/catalog/fanuc-m-10id-12/
   - FANUC M-10iA/7L (R-30iB) — https://robosvex.com/catalog/fanuc-m-10ia-7l-r-30ib/
   - FANUC R-2000iC/210F — https://robosvex.com/catalog/fanuc-r-2000ic-210f/
@@ -164,6 +212,36 @@ Also in the current sourcing list: FANUC M-410iC/185 (palletizing), FANUC M-710i
   - AGV / AMR battery pack — https://robosvex.com/catalog/agv-amr-battery-pack/
   - DYNAMIXEL X430-210 gear & bearing set — https://robosvex.com/catalog/dynamixel-x430-210-gear-bearing-set/
   - DYNAMIXEL maintenance kit (bundle) — https://robosvex.com/catalog/dynamixel-maintenance-kit-bundle/
+  - FANUC M-710iB — https://robosvex.com/catalog/fanuc-m-710ib/
+  - ABB IRB 6600 — https://robosvex.com/catalog/abb-irb-6600/
+  - ABB IRB 2400 — https://robosvex.com/catalog/abb-irb-2400/
+  - KUKA KR180 — https://robosvex.com/catalog/kuka-kr180/
+  - KAWASAKI RA020N — https://robosvex.com/catalog/kawasaki-ra020n/
+  - KAWASAKI FS30L — https://robosvex.com/catalog/kawasaki-fs30l/
+  - KAWASAKI BX200L — https://robosvex.com/catalog/kawasaki-bx200l/
+  - MITSUBISHI MELFA RV-4FL-D — https://robosvex.com/catalog/mitsubishi-melfa-rv-4fl-d/
+  - NACHI SH200 — https://robosvex.com/catalog/nachi-sh200/
+  - NACHI MZ07 — https://robosvex.com/catalog/nachi-mz07/
+  - DAIHEN MV-50 — https://robosvex.com/catalog/daihen-mv-50/
+  - YASKAWA ECR200 (NX100) — https://robosvex.com/catalog/yaskawa-ecr200-nx100/
+  - YASKAWA MH215II (DX200) — https://robosvex.com/catalog/yaskawa-mh215ii-dx200/
+  - YASKAWA MOTOMAN arm (arm only) — https://robosvex.com/catalog/yaskawa-motoman-arm-only/
+  - SEIKO EPSON SCARA robot — https://robosvex.com/catalog/seiko-epson-scara-robot/
+  - PANASONIC WG1400 (2 units) — https://robosvex.com/catalog/panasonic-wg1400/
+  - FANUC M-410iC/185 — https://robosvex.com/catalog/fanuc-m-410ic-185/
+  - Brooks Reliance 4-Axis ATR8 SCARA — https://robosvex.com/catalog/brooks-reliance-4-axis-atr8-scara/
+  - Brooks Acutran ATR7 ATM — https://robosvex.com/catalog/brooks-acutran-atr7-atm/
+  - Brooks Magnatran8 QuadraFly VTM — https://robosvex.com/catalog/brooks-magnatran8-quadrafly-vtm/
+  - Brooks Razor (Series 9 ATR) 300 mm — https://robosvex.com/catalog/brooks-razor-series-9-atr-300mm/
+  - Brooks Reliance ATM for NOVELLUS — https://robosvex.com/catalog/brooks-reliance-atm-novellus/
+  - RORZE RR732L2722 — https://robosvex.com/catalog/rorze-rr732l2722/
+  - RORZE RR410L3802 — https://robosvex.com/catalog/rorze-rr410l3802/
+  - Genmark GB Robot — https://robosvex.com/catalog/genmark-gb-robot/
+  - AC servo motor — https://robosvex.com/catalog/ac-servo-motor/
+  - Teach pendant — https://robosvex.com/catalog/teach-pendant/
+  - Robot gripper (electric / pneumatic) — https://robosvex.com/catalog/robot-gripper/
+  - Robot cable & dress-pack harness — https://robosvex.com/catalog/robot-cable-dress-pack-harness/
+  - DYNAMIXEL horn, cable & bracket set — https://robosvex.com/catalog/dynamixel-horn-cable-bracket-set/
 - https://robosvex.com/#categories
 - https://robosvex.com/#catalog
 - https://robosvex.com/#export
@@ -171,6 +249,8 @@ Also in the current sourcing list: FANUC M-410iC/185 (palletizing), FANUC M-710i
 - https://robosvex.com/#contact
 - https://robosvex.com/guides/ — guide index
 - https://robosvex.com/guides/used-industrial-robot-export-checklist/ — used industrial robot export checklist (EN)
+- https://robosvex.com/guides/vi-nhap-khau-robot-cong-nghiep-cu/ — nhập khẩu robot công nghiệp cũ vào Việt Nam (VI)
+- https://robosvex.com/sell-to-us/ — sell idle industrial robots and surplus spare parts to ROBOSVEX (buyback)
 - https://robosvex.com/sitemap.xml
 
-_Last updated: 2026-12-31_
+_Last updated: 2027-01-01_
