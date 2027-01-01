@@ -203,6 +203,12 @@
   .hero-note strong { font-weight: 600; color: var(--ink-soft); }
   .hero-art { margin: 0; border: 1px solid var(--line); border-radius: 4px; background: #fff; overflow: hidden; }
   .hero-art img { width: 100%; height: auto; display: block; aspect-ratio: 4 / 3; object-fit: cover; }
+  .hero-art video { width: 100%; height: auto; display: block; aspect-ratio: 16 / 9; object-fit: cover; background: #f4f4f2; }
+  .hero-film-frame { display: block; }
+  .hero-film-cap { display: flex; align-items: center; flex-wrap: wrap; gap: 10px 14px; margin-top: 12px; }
+  .hero-film-btn { display: inline-flex; align-items: center; gap: 8px; background: var(--ink); color: #fff; text-decoration: none; font-size: 13.5px; letter-spacing: 0.02em; padding: 10px 16px; border: 1px solid var(--ink); border-radius: 3px; }
+  .hero-film-btn:hover, .hero-film-btn:focus-visible { background: #000; }
+  .hero-film-note { font-size: 12px; color: var(--muted); }
   .photo-note { margin: 10px 0 0; font-size: 12px; line-height: 1.5; color: var(--muted); }
   .cards-note { margin-top: 16px; }
   .vh { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
@@ -337,6 +343,7 @@
   @media (max-width: 960px) {
     .hero-grid { grid-template-columns: 1fr; gap: 32px; }
     .hero-art { max-width: 520px; }
+    .hero-film-note { display: none; }
     .stats-grid { grid-template-columns: repeat(2, 1fr); }
     .stat { border-left: 0; padding-left: 0; border-top: 1px solid var(--line); }
     .stat:nth-child(-n+2) { border-top: 0; }
@@ -435,9 +442,17 @@
 
       <div class="hero-media">
         <figure class="hero-art">
-          <img src="img/robots/hero-six-axis.webp" alt="Representative studio photo: six-axis articulated industrial robot arm" width="1200" height="900" fetchpriority="high" decoding="async">
+          <a class="hero-film-frame" href="https://youtu.be/HoNdAACYyM8" target="_blank" rel="noopener" aria-label="Watch the 35-second ROBOSVEX brand film on YouTube">
+            <video autoplay muted loop playsinline preload="metadata" poster="assets/video/robosvex_hero_poster.webp" width="1280" height="720" aria-hidden="true" tabindex="-1">
+              <source src="assets/video/robosvex_hero_loop_12s_muted.mp4" type="video/mp4">
+            </video>
+          </a>
+          <figcaption class="hero-film-cap">
+            <a class="hero-film-btn" href="https://youtu.be/HoNdAACYyM8" target="_blank" rel="noopener">Watch 35s Brand Film ▶</a>
+            <span class="hero-film-note">ROBOSVEX brand film · 35 s</span>
+          </figcaption>
         </figure>
-        <p class="photo-note">*Representative studio photo. Actual nameplate, condition, and unit photos are provided upon quotation.</p>
+        <p class="photo-note">*Representative studio footage. Actual nameplate, condition, and unit photos are provided upon quotation.</p>
       </div>
     </div>
   </section>
