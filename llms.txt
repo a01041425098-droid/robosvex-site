@@ -6,22 +6,22 @@ Key facts
 - Company: ROBOSVEX · SAEBO ENERGY Co., Ltd.
 - Location: Daejeon, South Korea
 - Contact: Daehyun Kim — a01041425098@gmail.com
-- Languages: English, Korean; guides in English and Vietnamese (Tiếng Việt)
+- Languages: English, Korean; guides in English, Vietnamese (Tiếng Việt) and Spanish (Español)
 - Pricing: Price on request only; no prices are published on the website.
 - Condition: as-is unless stated; nameplate year and condition are stated in writing at quotation.
 - Independence: ROBOSVEX is an independent supplier, not an authorized distributor of the manufacturers named.
 - Photos: the hero, category, catalog and guide images are representative studio photographs (unbranded, white background); actual nameplate, condition and unit photos are provided upon quotation.
-- Catalog: 76 entries (launched 31 December 2026 with 16; 30 added the same day; 30 more added on 1 January 2027) — industrial robots, cobots, wafer-handling robots, spare parts and maintenance consumables / compatible parts.
-- Pages: 4 category pages (/robots/, /cobots/, /spare-parts/, /consumables/) and 76 individual product pages under /catalog/{slug}/, each with specifications, a representative photo, a one-click quotation email link and FAQ. Guides in English and Vietnamese under /guides/. Free interactive tool: used robot import checklist under /tools/import-checklist/ (Vietnam, Thailand, Indonesia, Mexico).
+- Catalog: 106 entries (launched 31 December 2026 with 16; 30 added the same day; 30 more added on 1 January 2027; 30 more added on 2 January 2027) — industrial robots, cobots, wafer-handling robots, spare parts and maintenance consumables / compatible parts.
+- Pages: 4 category pages (/robots/, /cobots/, /spare-parts/, /consumables/) and 106 individual product pages under /catalog/{slug}/, each with specifications, a representative photo, a one-click quotation email link and FAQ. Guides in English, Vietnamese and Spanish under /guides/. Free interactive tool: used robot import checklist under /tools/import-checklist/ (Vietnam, Thailand, Indonesia, Mexico).
 
 ## Categories
 - Industrial Robots — https://robosvex.com/robots/ — six-axis articulated arms, welding robots, palletizing robots and semiconductor wafer-handling robots (payloads 3 kg to 500 kg; 56 entries).
 - Cobots — https://robosvex.com/cobots/ — collaborative robot arms and grippers (3 entries).
 - Spare Parts — https://robosvex.com/spare-parts/ — robot wrist unit, controller, arm assembly and DYNAMIXEL actuators and maintenance items (4 entries).
-- Maintenance Consumables — https://robosvex.com/consumables/ — joint reducers, encoder backup battery pack, joint grease, 3D LiDAR sensor, AGV / AMR battery pack, DYNAMIXEL maintenance sets, AC servo motor, teach pendant, robot gripper and cable & dress-pack harness (13 entries).
+- Maintenance Consumables — https://robosvex.com/consumables/ — joint reducers and reducer parts, encoder backup and controller UPS batteries, joint and linear-motion grease, seals, safety scanner, 3D LiDAR, force-torque sensor, machine vision camera, AC servo motors, servo drives, controller power supplies, I/O modules, memory cards, cooling kits, teach pendants and keypad overlays, pendant / servo / encoder cables, electric, pneumatic and vacuum grippers, tool changers, linear guides, timing belts, ball screws, AGV / AMR battery packs and DYNAMIXEL-compatible maintenance kits (43 entries).
 - Global Export Support — export documents, HS classification guidance, nameplate year checks, inspection, protective packing, sea or air freight from South Korea.
 
-## Catalog (December 2026 sourcing list — 65 units, 19 brands; 76 catalog entries)
+## Catalog (December 2026 sourcing list — 65 units, 19 brands; 106 catalog entries)
 All items: Price on request. Each entry links to its own page.
 
 ### Industrial Robots — six-axis articulated
@@ -123,6 +123,36 @@ All items: Price on request. Each entry links to its own page.
 - Robot gripper (electric / pneumatic) — End-of-arm tooling — Two-finger electric or pneumatic gripper for robot wrists — stroke and payload matched to the task — New and refurbished — https://robosvex.com/catalog/robot-gripper/
 - Robot cable & dress-pack harness — Cable / harness — Power, encoder and dress-pack cable assemblies for robot arms — connector and length matched to the model and axis — New and refurbished — https://robosvex.com/catalog/robot-cable-dress-pack-harness/
 - DYNAMIXEL horn, cable & bracket set — Actuator spare parts — Horn, 3-pin / 6-pin cable, frame bracket and U2D2 interface for X / MX / AX series actuators — model-specific — New spare parts — inspected — https://robosvex.com/catalog/dynamixel-horn-cable-bracket-set/
+- 2D safety laser scanner — Safety sensor — Safety laser scanner for AGV / AMR navigation and robot-cell guarding — detection range, protective field set and interface confirmed on request — Used, refurbished and new — https://robosvex.com/catalog/safety-laser-scanner-2d/
+- Six-axis force-torque sensor — Force-torque sensor — Six-axis force-torque sensor for cobot and robot wrists — measuring range, flange and interface matched to the robot — New and refurbished — https://robosvex.com/catalog/force-torque-sensor-6-axis/
+- Machine vision camera — Vision sensor — Industrial machine vision camera for robot guidance and inspection — resolution, interface and lens matched to the task — New and refurbished — https://robosvex.com/catalog/machine-vision-camera/
+- Teach pendant cable assembly — Pendant cable — Pendant cable with connector for industrial robot controllers — controller family, length and connector matched to the pendant — New and refurbished — https://robosvex.com/catalog/teach-pendant-cable/
+- Servo motor power cable — Servo cable — Power cable for robot servo motors — connector type, pinout and length matched to the motor and axis — New — https://robosvex.com/catalog/servo-motor-power-cable/
+- Encoder feedback cable — Encoder cable — Encoder signal cable for robot servo motors — connector, pinout and length matched to the motor and controller — New — https://robosvex.com/catalog/encoder-feedback-cable/
+- Cable carrier (drag chain) — Cable carrier — Energy chain (drag chain) for robot rails, gantries and linear axes — inner height, width and bend radius confirmed on request — New and refurbished — https://robosvex.com/catalog/cable-carrier-drag-chain/
+- Linear guide & ball screw grease — Linear-motion lubricant — Grease for linear guides, ball screws and racks — tube or cartridge; grade confirmed against the manufacturer specification — New — https://robosvex.com/catalog/linear-guide-ball-screw-grease/
+- Joint seal & O-ring kit — Seal kit — Oil seal, O-ring and gasket set for robot joints and reducers — size matched to the reducer frame and axis — New spare set — inspected — https://robosvex.com/catalog/joint-seal-or-ring-kit/
+- Controller UPS battery — UPS battery — UPS battery for robot controllers — voltage, connector and service life confirmed by controller family — New — https://robosvex.com/catalog/controller-ups-battery/
+- Servo drive (amplifier) unit — Servo drive — Servo drive / amplifier for industrial robot axes — model matched to the servo motor and controller family — Used, refurbished and new — https://robosvex.com/catalog/servo-drive-unit/
+- Controller power supply unit — Power supply — Power supply unit (PSU) for robot controllers — input voltage, output rails and part number matched to the controller — Used, refurbished and new — https://robosvex.com/catalog/controller-power-supply-unit/
+- Controller I/O module — I/O module — Digital / analog I/O board for robot controllers — model, channel count and fieldbus matched to the controller rack — Used, refurbished and new — https://robosvex.com/catalog/controller-io-module/
+- Controller memory card (CF / SSD) — Memory card — CompactFlash or SSD program storage for robot controllers — capacity and format confirmed by controller model — New and refurbished — https://robosvex.com/catalog/controller-memory-card/
+- Controller cooling fan & filter kit — Cooling kit — Replacement cooling fans and filter pads for robot controller cabinets — voltage and frame size confirmed on request — New — https://robosvex.com/catalog/controller-cooling-fan-kit/
+- Harmonic drive cross-roller bearing — Bearing — Cross-roller bearing for strain-wave (harmonic) reducers — inner diameter and size matched to the reducer frame — New spare part — inspected — https://robosvex.com/catalog/harmonic-drive-cross-roller-bearing/
+- Harmonic drive gear set (flexspline & circular spline) — Gear set — Flexspline, circular spline and wave generator set for strain-wave reducers — frame size and ratio matched to the joint — New spare set — inspected — https://robosvex.com/catalog/harmonic-drive-gear-set/
+- RV reducer bearing kit — Bearing kit — Bearings, pins and seals for RV (cycloidal) reducers — size and part numbers matched to the reducer model — New spare kit — inspected — https://robosvex.com/catalog/rv-reducer-bearing-kit/
+- Servo motor holding brake — Holding brake — Electromagnetic holding brake for robot servo motors — voltage, torque and model matched to the motor — New and refurbished — https://robosvex.com/catalog/servo-motor-holding-brake/
+- Teach pendant keypad overlay — Pendant keypad — Replacement keypad membrane and touch overlay for teach pendants — controller family and part number matched on request — New spare part — https://robosvex.com/catalog/teach-pendant-keypad-overlay/
+- Vacuum gripper (suction cup) assembly — Vacuum gripper — Vacuum gripper with suction cups, ejector and mounting flange for box, sheet and glass handling — cup size and payload matched to the task — New and refurbished — https://robosvex.com/catalog/vacuum-gripper-suction-cup/
+- Robot tool changer (quick-change) — Tool changer — Quick-change tool changer for robot wrists — payload, coupling and air / electrical pass-through matched to the application — New — https://robosvex.com/catalog/robot-tool-changer/
+- Linear guide rail & carriage — Linear guide — Profile linear guide rail and carriage for robot seventh axis, gantry and linear tracks — size, length and preload confirmed on request — New and refurbished — https://robosvex.com/catalog/linear-guide-rail-carriage/
+- Robot axis timing belt — Timing belt — Toothed timing belt for SCARA and articulated robot axes — pitch, width and length matched to the axis — New — https://robosvex.com/catalog/robot-axis-timing-belt/
+- Ball screw for robot axis — Ball screw — Ball screw and nut for robot linear axes and wrists — diameter, lead and length matched to the axis — New and refurbished — https://robosvex.com/catalog/robot-axis-ball-screw/
+- DYNAMIXEL XL430-W250 gear & bearing set — Actuator gear set XL430 — Gear and bearing replacement set for XL430-W250 series actuators — New spare set — inspected — https://robosvex.com/catalog/dynamixel-xl430-w250-gear-set/
+- DYNAMIXEL XM540-W270 gear & bearing set — Actuator gear set XM540 — Gear and bearing replacement set for XM540-W270 series actuators — New spare set — inspected — https://robosvex.com/catalog/dynamixel-xm540-w270-gear-set/
+- DYNAMIXEL AX-12A gear & horn set — Actuator gear set AX-12A — Gear set, horn and bearings for AX-12A series actuators — New spare set — inspected — https://robosvex.com/catalog/dynamixel-ax-12a-gear-horn-set/
+- DYNAMIXEL MX-64 / MX-106 gear set — Actuator gear set MX-64 — Gear set and bearings for MX-64 and MX-106 series actuators — matched to the actuator model — New spare set — inspected — https://robosvex.com/catalog/dynamixel-mx-64-mx-106-gear-set/
+- DYNAMIXEL U2D2 interface & power hub — Interface board — U2D2 USB-to-TTL interface and power hub for DYNAMIXEL X / MX / AX series actuators — cables and connectors confirmed on request — New spare part — inspected — https://robosvex.com/catalog/dynamixel-u2d2-interface-hub/
 
 The catalog above covers the December 2026 sourcing list except a few duplicate or sold units held back. Ask for a model and ROBOSVEX will confirm availability, year and condition.
 
@@ -136,6 +166,7 @@ The catalog above covers the December 2026 sourcing list except a few duplicate 
 ## Guides
 - Used industrial robot export checklist from South Korea (EN) — model and nameplate year, HS 8479.50 / 85.15 / 8479.90 / 8486, Vietnam Circular 56/2026 age limits, India FTP 2023 Para 2.31, Mexico TIGIE 2026 duty treatment, Brazil Portaria Secex 249/2023, export documents, inspection, packing, FAQ: https://robosvex.com/guides/used-industrial-robot-export-checklist/
 - Nhập khẩu robot công nghiệp cũ vào Việt Nam (VI) — hồ sơ hải quan, giới hạn năm sản xuất theo Circular 56/2026/TT-BKHCN (HS 84.79 tối đa 20 năm, HS 85.15 tối đa 10 năm), Nghị định 292/2026/NĐ-CP, thuế MFN 0% và VAT 10% từ 1/1/2027, biển tên máy, kiểm tra trước khi giao hàng, vật tư bảo trì, thu mua robot công nghiệp cũ (/sell-to-us/), FAQ: https://robosvex.com/guides/vi-nhap-khau-robot-cong-nghiep-cu/
+- Importar un robot industrial usado desde Corea del Sur a Latinoamérica (ES) — México (TIGIE 2026 8479.50.01 arancel general 0%, DTA 0.8%, IVA 16%, Padrón de Importadores, pedimento, IMMEX, perito valuador, NOM, SEMARNAT cuando aplique), Brasil (Portaria Secex 249/2023 Seção III y Anexo V, licencia de importación, producción nacional, NR-12, INMETRO CIU), Chile (ad valorem 6% más recargo de 50% para usados, IVA 19%), Perú (ad valorem 0/4/6/11%, IGV 16% + IPM 2%, valoración de usados), Colombia (licencia previa VUCE, Decreto 925/2013, IVA 19%), inspección antes del embarque, consumibles compatibles, compra de equipos inactivos (/sell-to-us/), FAQ: https://robosvex.com/guides/es-importar-robot-industrial-usado-latinoamerica/
 - All guides: https://robosvex.com/guides/
 
 ## Tools
@@ -162,14 +193,21 @@ The catalog above covers the December 2026 sourcing list except a few duplicate 
 - Hồ sơ kiểm tra chất lượng và tiêu chuẩn kỹ thuật gồm những gì? — Nhóm hàng 8479 không thuộc danh mục hàng hóa phải kiểm tra chất lượng theo Circular 36/2026/TT-BKHCN, nên robot HS 8479 không phải kiểm tra chất lượng thông thường. Về tiêu chuẩn kỹ thuật, máy phải phù hợp QCVN, hoặc TCVN, tiêu chuẩn quốc gia G7 hay Hàn Quốc khi không có QCVN. Hồ sơ dùng thư xác nhận của nhà sản xuất (hợp pháp hóa lãnh sự đối với nguồn gốc G7 và Hàn Quốc) hoặc giấy chứng nhận kiểm tra của tổ chức được chỉ định; nếu chưa có giấy chứng nhận tại thời điểm hàng đến, có thể bổ sung trong vòng 30 ngày.
 - ROBOSVEX kiểm tra và cung cấp những gì trước khi giao hàng? — Trước khi giao, ROBOSVEX cung cấp ảnh biển tên và ảnh các mặt của máy, video chạy thử theo yêu cầu và hoan nghênh kiểm tra độc lập (bên thứ ba) trước khi xuất hàng. Danh mục kiểm tra gồm: chuyển động từng trục, nhật ký cảnh báo của bộ điều khiển, tình trạng và tuổi pin dự phòng encoder, tiếng ồn và độ rơ của hộp giảm tốc, tình trạng dây cáp và dress-pack, bộ gắp, bộ điều khiển và teach pendant, biển tên rõ ràng. Tình trạng (đã qua sử dụng, chưa sử dụng hoặc tân trang) được ghi rõ trong báo giá.
 
+### FAQ — Guía en español (ES)
+- ¿Necesito un permiso previo para importar un robot industrial usado a México? — Para maquinaria usada de los capítulos 84 y 85 no hay permiso previo de la Secretaría de Economía; la lista de permiso previo de mercancía usada cubre vehículos y llantas. El importador necesita RFC activo, inscripción en el Padrón de Importadores del SAT, un encargo conferido a un agente aduanal y el pedimento. La fracción 8479.50.01 figura exenta del arancel general (0%) en la TIGIE 2026, con DTA de 0.8% e IVA de 16%. La NOM aplicable se verifica en importación definitiva; confirme con su agente aduanal antes del embarque.
+- ¿El robot usado paga más arancel en Chile, Perú o Colombia? — En Chile, la mercancía usada cuya importación se autoriza paga un recargo del 50% sobre los derechos ad valorem (el arancel general de 6% pasa a cerca de 9%), más IVA de 19% sobre CIF más arancel; un certificado de origen del acuerdo comercial con Corea puede rebajar el ad valorem. En Perú, el ad valorem es de 0%, 4%, 6% u 11% según la subpartida, más IGV de 16% e IPM de 2%. En Colombia, la maquinaria usada requiere licencia previa en la VUCE y paga el arancel de su subpartida más IVA de 19%. Confirme la tarifa vigente el día de la importación con su agente aduanal.
+- ¿Qué valor en aduana se declara para un robot usado? — Se parte del valor de transacción de la factura, pero la autoridad puede revisarlo. En México, la Ley Aduanera (artículo 78) permite a la autoridad aduanera rechazar el valor declarado de mercancía usada y determinar el valor comercial con su propio avalúo; un avalúo privado de un perito valuador, junto con la factura, el comprobante de pago y las fotos de placa, ayuda a sustentar el valor declarado. En Perú, cuando no procede el valor de transacción se aplican los métodos del Acuerdo de Valoración de la OMC; para mercancía usada, el sexto método considera el precio de nueva menos 10% por año hasta un máximo del 50%, precios de referencia o el precio estimado por un perito independiente registrado ante una entidad pública. Guarde factura, pago, placa y fotos.
+- ¿Qué documentos prepara ROBOSVEX para la exportación? — Para cada pedido preparamos la factura comercial, la lista de empaque, el certificado de origen y el conocimiento de embarque o guía aérea, junto con la foto de la placa de identificación y la declaración del año de fabricación; el video de prueba y la inspección de tercera parte están disponibles a solicitud. Los documentos adicionales que pida su agente aduanal —carta de confirmación del fabricante, certificado de inspección u otro— se coordinan según el caso.
+- ¿ROBOSVEX es distribuidor oficial y qué condición tienen los equipos? — No. ROBOSVEX es un proveedor independiente de equipos usados, sin uso y reacondicionados; los nombres de marca y modelo se usan solo para identificar el equipo y pertenecen a sus titulares. Cada cotización indica la condición (usado, sin uso o reacondicionado) y el año leído de la placa; los equipos se venden tal como están (as-is) salvo indicación contraria. La inspección de tercera parte antes del embarque es bienvenida.
+
 ## Pages
 - https://robosvex.com/ — main catalog and contact
 - Category pages
   - https://robosvex.com/robots/ — Industrial Robots (56)
   - https://robosvex.com/cobots/ — Cobots (3)
   - https://robosvex.com/spare-parts/ — Spare Parts (4)
-  - https://robosvex.com/consumables/ — Maintenance Consumables (13)
-- Product pages (76)
+  - https://robosvex.com/consumables/ — Maintenance Consumables (43)
+- Product pages (106)
   - FANUC M-10iD/12 — https://robosvex.com/catalog/fanuc-m-10id-12/
   - FANUC M-10iA/7L (R-30iB) — https://robosvex.com/catalog/fanuc-m-10ia-7l-r-30ib/
   - FANUC R-2000iC/210F — https://robosvex.com/catalog/fanuc-r-2000ic-210f/
@@ -246,6 +284,36 @@ The catalog above covers the December 2026 sourcing list except a few duplicate 
   - Robot gripper (electric / pneumatic) — https://robosvex.com/catalog/robot-gripper/
   - Robot cable & dress-pack harness — https://robosvex.com/catalog/robot-cable-dress-pack-harness/
   - DYNAMIXEL horn, cable & bracket set — https://robosvex.com/catalog/dynamixel-horn-cable-bracket-set/
+  - 2D safety laser scanner — https://robosvex.com/catalog/safety-laser-scanner-2d/
+  - Six-axis force-torque sensor — https://robosvex.com/catalog/force-torque-sensor-6-axis/
+  - Machine vision camera — https://robosvex.com/catalog/machine-vision-camera/
+  - Teach pendant cable assembly — https://robosvex.com/catalog/teach-pendant-cable/
+  - Servo motor power cable — https://robosvex.com/catalog/servo-motor-power-cable/
+  - Encoder feedback cable — https://robosvex.com/catalog/encoder-feedback-cable/
+  - Cable carrier (drag chain) — https://robosvex.com/catalog/cable-carrier-drag-chain/
+  - Linear guide & ball screw grease — https://robosvex.com/catalog/linear-guide-ball-screw-grease/
+  - Joint seal & O-ring kit — https://robosvex.com/catalog/joint-seal-or-ring-kit/
+  - Controller UPS battery — https://robosvex.com/catalog/controller-ups-battery/
+  - Servo drive (amplifier) unit — https://robosvex.com/catalog/servo-drive-unit/
+  - Controller power supply unit — https://robosvex.com/catalog/controller-power-supply-unit/
+  - Controller I/O module — https://robosvex.com/catalog/controller-io-module/
+  - Controller memory card (CF / SSD) — https://robosvex.com/catalog/controller-memory-card/
+  - Controller cooling fan & filter kit — https://robosvex.com/catalog/controller-cooling-fan-kit/
+  - Harmonic drive cross-roller bearing — https://robosvex.com/catalog/harmonic-drive-cross-roller-bearing/
+  - Harmonic drive gear set (flexspline & circular spline) — https://robosvex.com/catalog/harmonic-drive-gear-set/
+  - RV reducer bearing kit — https://robosvex.com/catalog/rv-reducer-bearing-kit/
+  - Servo motor holding brake — https://robosvex.com/catalog/servo-motor-holding-brake/
+  - Teach pendant keypad overlay — https://robosvex.com/catalog/teach-pendant-keypad-overlay/
+  - Vacuum gripper (suction cup) assembly — https://robosvex.com/catalog/vacuum-gripper-suction-cup/
+  - Robot tool changer (quick-change) — https://robosvex.com/catalog/robot-tool-changer/
+  - Linear guide rail & carriage — https://robosvex.com/catalog/linear-guide-rail-carriage/
+  - Robot axis timing belt — https://robosvex.com/catalog/robot-axis-timing-belt/
+  - Ball screw for robot axis — https://robosvex.com/catalog/robot-axis-ball-screw/
+  - DYNAMIXEL XL430-W250 gear & bearing set — https://robosvex.com/catalog/dynamixel-xl430-w250-gear-set/
+  - DYNAMIXEL XM540-W270 gear & bearing set — https://robosvex.com/catalog/dynamixel-xm540-w270-gear-set/
+  - DYNAMIXEL AX-12A gear & horn set — https://robosvex.com/catalog/dynamixel-ax-12a-gear-horn-set/
+  - DYNAMIXEL MX-64 / MX-106 gear set — https://robosvex.com/catalog/dynamixel-mx-64-mx-106-gear-set/
+  - DYNAMIXEL U2D2 interface & power hub — https://robosvex.com/catalog/dynamixel-u2d2-interface-hub/
 - https://robosvex.com/#categories
 - https://robosvex.com/#catalog
 - https://robosvex.com/#export
@@ -254,6 +322,7 @@ The catalog above covers the December 2026 sourcing list except a few duplicate 
 - https://robosvex.com/guides/ — guide index
 - https://robosvex.com/guides/used-industrial-robot-export-checklist/ — used industrial robot export checklist (EN)
 - https://robosvex.com/guides/vi-nhap-khau-robot-cong-nghiep-cu/ — nhập khẩu robot công nghiệp cũ vào Việt Nam (VI)
+- https://robosvex.com/guides/es-importar-robot-industrial-usado-latinoamerica/ — importar un robot industrial usado a México, Brasil, Chile, Perú y Colombia (ES)
 - https://robosvex.com/sell-to-us/ — sell idle industrial robots and surplus spare parts to ROBOSVEX (buyback)
 - https://robosvex.com/tools/import-checklist/ — free used robot import checklist (Vietnam, Thailand, Indonesia, Mexico)
 - https://robosvex.com/sitemap.xml
